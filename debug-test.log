@@ -1,0 +1,104 @@
+20:13:10 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug-test.log
+20:13:12 | INFO    | fact_checker.ollama_client | Calling Ollama semantic relevance filter for 7 article(s)
+20:14:25 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "refutes",
+      "score": 0.8,
+      "reason": "Discusses Putin's recent actions and statements, indicating he is still alive."
+    },
+    {
+      "id": 2,
+      "relation": "context",
+      "score": 0.7,
+      "reason": "Discusses pressure on Putin, but does not confirm or deny his death."
+    },
+    {
+      "id": 3,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses Yulia Navalnaya, who is not the subject of the claim."
+    },
+    {
+      "id": 4,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses a fire in Russia, not Putin's death."
+    },
+    {
+      "id": 5,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses Putin's meeting with Xi Jinping, not his death."
+    },
+    {
+      "id": 6,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Directly addresses the claim but is a false denial."
+    },
+    {
+      "id": 7,
+      "relation": "supports",
+      "score": 0.9,
+      "reason": "Reports the death of Alexei Navalny, a critic of Putin, supporting the claim."
+    }
+  ]
+}
+20:14:25 | INFO    | fact_checker.ollama_client | Semantic filter kept 3/7 article(s)
+20:14:25 | INFO    | fact_checker.ollama_client | Kept [supports 0.90] CNN: Putin critic Alexey Navalny dead at 47, Russian Prison Service says
+20:14:25 | INFO    | fact_checker.ollama_client | Kept [refutes 0.80] AP: Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement
+20:14:25 | INFO    | fact_checker.ollama_client | Kept [context 0.70] CNN: Time is not in Russia?s favor: Battlefield losses and economic pain pile pressure on Putin, European spy chief says
+20:15:08 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug-test.log
+20:15:10 | INFO    | fact_checker.ollama_client | Calling Ollama semantic relevance filter for 7 article(s)
+20:16:21 | DEBUG   | fact_checker.ollama_client | Raw relevance response: {
+  "articles": [
+    {
+      "id": 1,
+      "relation": "refutes",
+      "score": 0.8,
+      "reason": "Mentions Putin speaking/meeting/appearing, contradicting the claim of death."
+    },
+    {
+      "id": 2,
+      "relation": "context",
+      "score": 0.7,
+      "reason": "Discusses pressure on Putin, potentially relevant to his health."
+    },
+    {
+      "id": 3,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Talks about holding Putin accountable, not addressing his death."
+    },
+    {
+      "id": 4,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses a different fatal fire, not related to Putin's death."
+    },
+    {
+      "id": 5,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Discusses Putin's meeting with another leader, not his death."
+    },
+    {
+      "id": 6,
+      "relation": "unrelated",
+      "score": 0.0,
+      "reason": "Denies death rumors, but the claim is about Putin's death."
+    },
+    {
+      "id": 7,
+      "relation": "supports",
+      "score": 0.9,
+      "reason": "Reports Putin's critic dying, supporting the claim of Putin's death."
+    }
+  ]
+}
+20:16:21 | INFO    | fact_checker.ollama_client | Rejected by deterministic guard [refutes 0.80] AP: Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement
+20:16:21 | INFO    | fact_checker.ollama_client | Rejected by deterministic guard [supports 0.90] CNN: Putin critic Alexey Navalny dead at 47, Russian Prison Service says
+20:16:21 | INFO    | fact_checker.ollama_client | Semantic filter kept 1/7 article(s)
+20:16:21 | INFO    | fact_checker.ollama_client | Kept [context 0.70] CNN: Time is not in Russia?s favor: Battlefield losses and economic pain pile pressure on Putin, European spy chief says

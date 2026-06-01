@@ -1,0 +1,2 @@
+"""News fact checking pipeline."""
+

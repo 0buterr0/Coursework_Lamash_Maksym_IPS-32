@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>News Fact Check</title>
+    <link rel="stylesheet" href="/web/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-labelledby="page-title">
+        <div class="masthead">
+          <p class="eyebrow">15-source verification</p>
+          <h1 id="page-title">Fact Console</h1>
+          <p class="summary">
+            Paste a news claim, compare it across trusted sources, and save the
+            clean version into SQLite.
+          </p>
+        </div>
+
+        <form id="check-form" class="check-form">
+          <label for="claim">News claim</label>
+          <textarea
+            id="claim"
+            name="claim"
+            rows="7"
+            placeholder="Например: правительство объявило новые правила..."
+            required
+          ></textarea>
+
+          <div class="controls">
+            <label class="compact-field">
+              Model
+              <input id="model" name="model" value="llama3.1" />
+            </label>
+            <label class="compact-field">
+              Articles/source
+              <input
+                id="per-source-limit"
+                name="per-source-limit"
+                type="number"
+                min="1"
+                max="5"
+                value="1"
+              />
+            </label>
+            <button id="submit-button" type="submit">Check claim</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="result-panel" aria-live="polite">
+        <div class="status-line">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Ready</span>
+        </div>
+
+        <div id="empty-state" class="empty-state">
+          <p>Result will appear here after the check finishes.</p>
+        </div>
+
+        <article id="result" class="result hidden">
+          <div class="verdict-row">
+            <span id="verdict" class="verdict">unknown</span>
+            <span id="confidence" class="confidence">0%</span>
+          </div>
+          <h2>Verified story</h2>
+          <p id="verified-story"></p>
+
+          <div class="columns">
+            <section>
+              <h3>Agreed</h3>
+              <ul id="agreed-points"></ul>
+            </section>
+            <section>
+              <h3>Disputed</h3>
+              <ul id="disputed-points"></ul>
+            </section>
+            <section>
+              <h3>Missing</h3>
+              <ul id="missing-context"></ul>
+            </section>
+          </div>
+
+          <h2>Sources</h2>
+          <div id="sources" class="sources"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/web/app.js"></script>
+  </body>
+</html>

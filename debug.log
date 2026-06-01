@@ -1,0 +1,1516 @@
+19:10:28 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+19:10:28 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+19:10:28 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+19:10:32 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+19:11:15 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+19:11:15 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+19:11:15 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+19:11:17 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+19:11:17 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+19:11:18 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+19:11:41 | INFO    | __main__ | POST /api/check received from browser
+19:11:41 | INFO    | __main__ | GUI request: claim='putin is dead' model=gemma:latest per_source_limit=3
+19:11:41 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+19:11:41 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+19:11:41 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+19:11:41 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+19:11:41 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+19:11:41 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+19:11:41 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+19:11:41 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+19:11:41 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+19:11:41 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTP connection (1): rss.cnn.com:80
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): feeds.bbci.co.uk:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): apnews.com:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): rss.nytimes.com:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): feeds.skynews.com:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.theguardian.com:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.aljazeera.com:443
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): feeds.npr.org:443
+19:11:41 | DEBUG   | urllib3.connectionpool | http://rss.cnn.com:80 "GET /rss/edition.rss HTTP/1.1" 200 None
+19:11:41 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s)
+19:11:41 | DEBUG   | fact_checker.sources.rss | CNN: loading article text score=0.50 url=https://www.cnn.com/2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html
+19:11:41 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.cnn.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | https://apnews.com:443 "GET /hub/ap-top-news?output=rss HTTP/1.1" 301 None
+19:11:42 | DEBUG   | urllib3.connectionpool | https://www.theguardian.com:443 "GET /world/rss HTTP/1.1" 200 30135
+19:11:42 | DEBUG   | urllib3.connectionpool | https://rss.nytimes.com:443 "GET /services/xml/rss/nyt/HomePage.xml HTTP/1.1" 200 10292
+19:11:42 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s)
+19:11:42 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+19:11:42 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): rss.dw.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | https://feeds.bbci.co.uk:443 "GET /news/rss.xml HTTP/1.1" 200 5711
+19:11:42 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s)
+19:11:42 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.50 url=https://www.bbc.com/news/articles/c0q2yle5e0yo?at_medium=RSS&at_campaign=rss
+19:11:42 | DEBUG   | urllib3.connectionpool | https://www.aljazeera.com:443 "GET /xml/rss/all.xml HTTP/1.1" 200 4205
+19:11:42 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s)
+19:11:42 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+19:11:42 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.france24.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.bbc.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | https://feeds.npr.org:443 "GET /1001/rss.xml HTTP/1.1" 200 4192
+19:11:42 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s)
+19:11:42 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+19:11:42 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.euronews.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | https://www.cnn.com:443 "GET /2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html HTTP/1.1" 302 0
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): edition.cnn.com:443
+19:11:42 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s)
+19:11:42 | DEBUG   | urllib3.connectionpool | https://apnews.com:443 "GET / HTTP/1.1" 200 None
+19:11:42 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.50 url=https://www.theguardian.com/film/2026/may/27/russian-director-andrey-zvyagintsev-makes-appeal-to-putin
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.theguardian.com:443
+19:11:42 | DEBUG   | urllib3.connectionpool | https://feeds.skynews.com:443 "GET /feeds/rss/world.xml HTTP/1.1" 200 12324
+19:11:42 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s)
+19:11:42 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+19:11:42 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+19:11:42 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): rss.politico.com:443
+19:11:43 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s)
+19:11:43 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+19:11:43 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.cbsnews.com:443
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.euronews.com:443 "GET /rss?level=theme&name=news HTTP/1.1" 200 31933
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.bbc.com:443 "GET /news/articles/c0q2yle5e0yo?at_medium=RSS&at_campaign=rss HTTP/1.1" 200 54597
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.france24.com:443 "GET /en/rss HTTP/1.1" 200 9277
+19:11:43 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s)
+19:11:43 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.50 url=https://www.france24.com/en/video/20260527-europe-new-far-right-generation-turns-away-from-putin
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.france24.com:443
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.theguardian.com:443 "GET /film/2026/may/27/russian-director-andrey-zvyagintsev-makes-appeal-to-putin HTTP/1.1" 200 56947
+19:11:43 | DEBUG   | urllib3.connectionpool | https://rss.dw.com:443 "GET /xml/rss-en-all HTTP/1.1" 200 23155
+19:11:43 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s)
+19:11:43 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+19:11:43 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): abcnews.go.com:443
+19:11:43 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s)
+19:11:43 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.50 url=https://www.dw.com/en/putin-offers-debt-relief-to-new-recruits-for-ukraine-war/a-77292937?maca=en-rss-en-all-1573-xml-mrss
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.dw.com:443
+19:11:43 | DEBUG   | urllib3.connectionpool | https://edition.cnn.com:443 "GET /2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html HTTP/1.1" 200 743053
+19:11:43 | DEBUG   | urllib3.connectionpool | https://rss.politico.com:443 "GET /politics-news.xml HTTP/1.1" 200 None
+19:11:43 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=2773 title=Family of mum, 30, shot dead outside Sheffield bar pay tribute to 'beautiful soul'
+19:11:43 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.50 url=https://www.bbc.com/news/articles/cgkpplz4lxvo?at_medium=RSS&at_campaign=rss
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.bbc.com:443
+19:11:43 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=3422 title=‘Put an end to this war’: Russian director Andrey Zvyagintsev makes new plea to Putin
+19:11:43 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.50 url=https://www.theguardian.com/uk-news/2026/may/27/shanice-brookes-family-tribute-sheffield
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.theguardian.com:443
+19:11:43 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s)
+19:11:43 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.50 url=https://www.politico.com/video/2026/05/21/ukraines-ambassador-on-trump-putin-and-the-path-to-peace-2069123
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.politico.com:443
+19:11:43 | DEBUG   | fact_checker.sources.rss | CNN: article text chars=6697 title=What pet cemeteries reveal about being human
+19:11:43 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+19:11:43 | INFO    | fact_checker.pipeline | CNN returned 1 relevant article(s)
+19:11:43 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): feeds.nbcnews.com:443
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.cbsnews.com:443 "GET /latest/rss/main HTTP/1.1" 200 8148
+19:11:43 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s)
+19:11:43 | INFO    | fact_checker.pipeline | CBS News returned 0 relevant article(s)
+19:11:43 | DEBUG   | urllib3.connectionpool | https://www.france24.com:443 "GET /en/video/20260527-europe-new-far-right-generation-turns-away-from-putin HTTP/1.1" 403 641
+19:11:43 | DEBUG   | fact_checker.sources.rss | France 24: article text request failed for https://www.france24.com/en/video/20260527-europe-new-far-right-generation-turns-away-from-putin
+19:11:43 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=0 title=Europe: New far-right generation turns away from Putin
+19:11:43 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+19:11:44 | DEBUG   | urllib3.connectionpool | https://www.politico.com:443 "GET /video/2026/05/21/ukraines-ambassador-on-trump-putin-and-the-path-to-peace-2069123 HTTP/1.1" 403 None
+19:11:44 | DEBUG   | fact_checker.sources.rss | Politico: article text request failed for https://www.politico.com/video/2026/05/21/ukraines-ambassador-on-trump-putin-and-the-path-to-peace-2069123
+19:11:44 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=0 title=Ukraine’s ambassador on Trump, Putin and the path to peace
+19:11:44 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+19:11:44 | DEBUG   | urllib3.connectionpool | https://www.bbc.com:443 "GET /news/articles/cgkpplz4lxvo?at_medium=RSS&at_campaign=rss HTTP/1.1" 200 50673
+19:11:44 | DEBUG   | urllib3.connectionpool | https://www.theguardian.com:443 "GET /uk-news/2026/may/27/shanice-brookes-family-tribute-sheffield HTTP/1.1" 200 50245
+19:11:44 | DEBUG   | urllib3.connectionpool | https://www.dw.com:443 "GET /en/putin-offers-debt-relief-to-new-recruits-for-ukraine-war/a-77292937?maca=en-rss-en-all-1573-xml-mrss HTTP/1.1" 200 None
+19:11:44 | DEBUG   | urllib3.connectionpool | https://abcnews.go.com:443 "GET /abcnews/topstories HTTP/1.1" 301 None
+19:11:44 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): abcnews.com:443
+19:11:44 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2672 title=Putin offers debt relief to new recruits for Ukraine war
+19:11:44 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.50 url=https://www.dw.com/en/belgium-train-collides-with-school-bus-several-dead/a-77296681?maca=en-rss-en-all-1573-xml-mrss
+19:11:44 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.dw.com:443
+19:11:44 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=1857 title=Hundreds of dead sharks found washed up on Welsh beaches
+19:11:44 | INFO    | fact_checker.pipeline | BBC News returned 2 relevant article(s)
+19:11:44 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=3047 title=Woman shot dead outside Sheffield bar had ‘biggest heart’, say family
+19:11:44 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.50 url=https://www.theguardian.com/us-news/2026/may/27/washington-paper-mill-implosion
+19:11:44 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.theguardian.com:443
+19:11:44 | DEBUG   | urllib3.connectionpool | https://feeds.nbcnews.com:443 "GET /nbcnews/public/news HTTP/1.1" 200 8947
+19:11:44 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s)
+19:11:44 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+19:11:44 | DEBUG   | urllib3.connectionpool | https://abcnews.com:443 "GET /abcnews/topstories HTTP/1.1" 200 None
+19:11:44 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s)
+19:11:44 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+19:11:44 | DEBUG   | urllib3.connectionpool | https://www.dw.com:443 "GET /en/belgium-train-collides-with-school-bus-several-dead/a-77296681?maca=en-rss-en-all-1573-xml-mrss HTTP/1.1" 200 39174
+19:11:45 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2350 title=Belgium: Train collides with school bus, several dead
+19:11:45 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.50 url=https://www.dw.com/en/the-dying-dream-of-the-dead-to-be-at-peace-with-life/a-77197682?maca=en-rss-en-all-1573-xml-mrss
+19:11:45 | DEBUG   | urllib3.connectionpool | Starting new HTTPS connection (1): www.dw.com:443
+19:11:45 | DEBUG   | urllib3.connectionpool | https://www.theguardian.com:443 "GET /us-news/2026/may/27/washington-paper-mill-implosion HTTP/1.1" 200 55954
+19:11:45 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=3597 title=Hope fades for nine missing after paper mill tank implosion in Washington state
+19:11:45 | INFO    | fact_checker.pipeline | The Guardian returned 3 relevant article(s)
+19:11:45 | DEBUG   | urllib3.connectionpool | https://www.dw.com:443 "GET /en/the-dying-dream-of-the-dead-to-be-at-peace-with-life/a-77197682?maca=en-rss-en-all-1573-xml-mrss HTTP/1.1" 200 None
+19:11:45 | DEBUG   | fact_checker.sources.rss | DW: article text chars=5774 title=The dying dream of the dead to be at peace with life
+19:11:45 | INFO    | fact_checker.pipeline | DW returned 3 relevant article(s)
+19:11:45 | INFO    | fact_checker.pipeline | Collected 11 source articles. Sending to Ollama.
+19:11:45 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 11 article(s)
+19:11:45 | DEBUG   | urllib3.connectionpool | Starting new HTTP connection (1): localhost:11434
+19:12:59 | DEBUG   | urllib3.connectionpool | http://localhost:11434 "POST /api/generate HTTP/1.1" 200 None
+19:12:59 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_true",
+  "verified_story": "Наконец, люди могут встретиться с умершими любимыми в своих снах перед смертью. Эти сны обычно оказываются успоканими и значимыми. Однако, биологическая причина этих снов пока не установлена.",
+  "confidence": 0.75,
+  "agreed_points": [
+    " emberek часто описывают такие сны как успокатные и значимые.",
+    "Эти сны часто включают встречи с умершими любимыми и животными.",
+    "Эти сны обычно касаются отношений, вопросов и прощения."
+  ],
+  "disputed_points": [],
+  "missing_context": "Не^{\u2018}яко подтверждено, что эти сны могут помочь людям справиться сMortalностью. Не^{\u2018}яко известно, имеют ли эти сны какие-либо долгосрочные эффекты."
+}
+19:12:59 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_true confidence=0.75
+19:12:59 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+19:12:59 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=3
+19:12:59 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:05:25 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:05:25 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:05:25 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:08:03 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:08:03 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:08:03 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:08:04 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+20:08:21 | INFO    | __main__ | POST /api/check received from browser
+20:08:21 | INFO    | __main__ | GUI request: claim='putin is dead' model=gemma:latest per_source_limit=1
+20:08:21 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+20:08:21 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:08:21 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:08:21 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:08:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:08:21 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:08:21 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:08:21 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:08:21 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:08:21 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:08:21 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+20:08:21 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+20:08:21 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+20:08:21 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+20:08:22 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+20:08:22 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+20:08:22 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+20:08:22 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+20:08:22 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+20:08:22 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+20:08:23 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+20:08:23 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+20:08:24 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+20:08:24 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+20:08:24 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+20:08:24 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+20:08:24 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+20:08:24 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+20:08:24 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+20:08:24 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+20:08:24 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+20:08:24 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+20:08:24 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+20:08:24 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+20:08:25 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+20:08:25 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+20:08:25 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+20:08:25 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+20:08:25 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+20:08:25 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+20:08:25 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+20:08:25 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+20:08:25 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+20:08:26 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+20:08:26 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+20:08:26 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+20:08:26 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+20:08:26 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+20:08:26 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+20:08:26 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+20:08:26 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+20:08:27 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+20:08:27 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+20:08:27 | DEBUG   | fact_checker.sources.rss | CNN: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3UwNG81c1lyTHYybEpMa3NPQTNNanhKN3lmdUVMM2tSZ1cyOVN3VGlIWXFtanNPM3ViXzlpNnJWZTJsYW1udDNreE0tU0NjbmdNb20wam5fTmFBWU9kc0VrOXNnOUpObWhvVnFlY3NsMWtUbDZ0em9lRkk0aWdWUXZyb1d1aUVyMEJic005U09lbEVCWFFMV0tqSQ?oc=5
+20:08:27 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+20:08:27 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:08:27 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:08:27 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 111 search item(s)
+20:08:27 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KS3hrRi1xT3JleFNSOTh2Nzk4cHpXLUxGWUZUX3QzSXhBdWhhWUZxb182bm9NMkVwZHZJZ0pMLVhtam82R1ZoVkx1cFRrNEFqZkN0TEc3a2tfdw?oc=5
+20:08:27 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+20:08:27 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s), 116 search item(s)
+20:08:27 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:08:27 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBTNDk2MEZoNWx5TlZIdm8wZUJXRHc1eWtWdDF4eEZvS0p5ODlUWDJ6eXhrVHYtYWg2RkZjN3NOVDVBMWJRbEpfdm5JSUZFVk1FUkRJR2hGd2t5bzl2Z2UzejU5eEh6WE9IYXhxODY0cU1UNTl2U2d1dnVrTnlINHBwX0ZFUXFEbkhSOWdEdzRBYXA3bnM0dWMzSzVOc1M1bHA0S3hZZ3FkUHpicXJ5RUZEakpTVWQ0REdCaVZEd3o0N204TWpmNlVFZlhGQQ?oc=5
+20:08:28 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.14 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUNDRERRRjRkWF9PdXh2ZHU2QmJ3V2I0anpHNXFhVXBYSTVZSWlzV21heUVFNkJPOHQ1eGFGYldULVFrdUJmNkh0YV9KSHpoN3Ruc0Vib3BYUjFLbHVXZGRuRkxQQTFHcHdJTnk2emZBMmJEdW9fSFlNNUNEeEFzYTdESlFheUU4WWwxQ0loTDBRRzl6Zk1Ma0J0R3IzTU5RSkd3WENPVUZxRVI5TGNv?oc=5
+20:08:28 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:08:28 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+20:08:28 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+20:08:28 | DEBUG   | fact_checker.sources.rss | CNN: article text chars=832 title=‘Time is not in Russia’s favor’: Battlefield losses and economic pain pile pressure on Putin, European spy chief says - CNN
+20:08:28 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:08:28 | INFO    | fact_checker.pipeline | CNN returned 1 relevant article(s)
+20:08:28 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWNXa0NLcXEzaDVuQ2E5bXFrUW5UWFY1azVuOHdNZkVHcVJYUWNuR3NKazhTa2VUWTdnX19iQXNldkgwSnZjaXc4LWFPQlRIOXNoTzBZTURlTm5tU25JamU0YTAyakhRemdOY1JKekRJb3JsYlB5ZHhJdGZpaEN0M3JJdG5heUhUOTIyTWRSM2dKT1JwRTJvdTBFWmI5aHk5NTd1ZkNhcGNDSUFlWnh5cTAybw?oc=5
+20:08:29 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+20:08:29 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Putin must be held accountable - Yulia Navalnaya - BBC
+20:08:29 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:08:29 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+20:08:29 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+20:08:29 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+20:08:29 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+20:08:29 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:08:29 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:08:29 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+20:08:29 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+20:08:29 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:08:29 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+20:08:29 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+20:08:30 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+20:08:30 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+20:08:30 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+20:08:30 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+20:08:30 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+20:08:30 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+20:08:30 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+20:08:30 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+20:08:30 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+20:08:30 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+20:08:30 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+20:08:31 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+20:08:31 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+20:08:31 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+20:08:31 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+20:08:31 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+20:08:31 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+20:08:31 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+20:08:31 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+20:08:31 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+20:08:32 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+20:08:32 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+20:08:32 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+20:08:32 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+20:08:32 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+20:08:32 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+20:08:32 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+20:08:32 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+20:08:32 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+20:08:33 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+20:08:33 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+20:08:33 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+20:08:33 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+20:08:33 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+20:08:33 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+20:08:33 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+20:08:33 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+20:08:33 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+20:08:33 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+20:08:33 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+20:08:33 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+20:08:33 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+20:08:34 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+20:08:34 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGZJNEszTWJ6b2xnd1BMTFVLUHowOTZ5OG90UEgwS05EaFFXQ28zMzFTaHc4S1AwZUJjclVnYU8ySTJXN1E2QTBWTVBNMGhHeEo3ZHhwWUdURjZvQm9XY2VTRDdXeEk5YkZWVEhOajNIbjdQN2dTallOWnRuU1U5aE5yNVM4bjhVVUlKUk9DT3dtQ0xpcHpTOWdRUldESWVlU0Z2SFp3?oc=5
+20:08:34 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+20:08:34 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+20:08:34 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+20:08:34 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+20:08:34 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+20:08:34 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+20:08:34 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+20:08:34 | DEBUG   | fact_checker.sources.rss | Euronews: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMi0gFBVV95cUxPek9Ta2RLYUJHZkIycU11TWtIWWxSV3VGSkVxUWtYbTE5RlJkcURiaTZhQUF0ZmIwTWIyUUFnSVpaZlFJeHVsTzBvc1k0WERSRWNpNXBjeFI3NzZsemV2TXQ0Q3R4NU81QU1tVnI4YlVNekh6U2x0bC0zdjk4RFZQYW01VE5zcWhCeHpZSEc0d21kaGdDQV9KdTc0NDMzSFFLV3otUEhDSk5UaENEeGRxTFlRaUdoa3FQbUhQSko5Q1VRVUhxeVRxdzVBWjM3YUdRU0E?oc=5
+20:08:35 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+20:08:35 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+20:08:35 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+20:08:35 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Putin ready to talk to Trump, Kyiv says no talks without Ukraine, Europe - France 24
+20:08:35 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:08:35 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+20:08:35 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+20:08:35 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+20:08:35 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:08:35 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+20:08:36 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+20:08:36 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+20:08:36 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+20:08:36 | DEBUG   | fact_checker.sources.rss | Euronews: article text chars=832 title=‘Lukashenka will fulfil all orders of Putin,’ Tsikhanouskaya says amid threats from Minsk and Moscow - Euronews.com
+20:08:36 | INFO    | fact_checker.pipeline | Euronews returned 1 relevant article(s)
+20:08:36 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:08:36 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:08:36 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+20:08:36 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivAFBVV95cUxObmF5eTk2VXhtYjlhRmxpanlIR01OTnZWVXhuYnNsdEktVlF1eXkxYUJibnlkbFlRUVRGcm9oVTE2bS15ZEs5SlhpLUhzWVNXbGJVc0NmRW00dWMzNmQwQzNEQzFscUVnV0JjMW04YkxOOUNqQVN2WkotSmpCa09jSHZleWl4aXpWUXhJNWYxXzBWSVlUTGRaaWc0R0VvamxnTl9jRFFQcFZoeF9scU9MUnhVLXhLNjlpcEl6RQ?oc=5
+20:08:37 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+20:08:37 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+20:08:37 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+20:08:37 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+20:08:37 | INFO    | fact_checker.pipeline | Collected 10 source articles. Sending to Ollama.
+20:08:37 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 10 article(s)
+20:10:00 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_false",
+  "verified_story": "Russian President Vladimir Putin and former US President Donald Trump both visited China recently, but there is no evidence to suggest that their visits had a significant impact on trade or geopolitical relations between the three countries.",
+  "confidence": 0.8,
+  "agreed_points": [
+    "Sources acknowledge that both Putin and Trump visited China and received red-carpet welcomes.",
+    "Sources agree that discussions of trade and economic cooperation were part of the visits."
+  ],
+  "disputed_points": [
+    "The extent to which the visits influenced trade negotiations or Chinese-Russian geopolitical relations is not clearly established."
+  ],
+  "missing_context": "Further research is needed to determine the long-term impact of these visits on US-China-Russia relations and any concrete outcomes in terms of trade or diplomacy."
+}
+20:10:00 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_false confidence=0.80
+20:10:00 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+20:10:00 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=4
+20:10:00 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+20:17:16 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+20:17:16 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+20:17:16 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+20:17:22 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+20:17:22 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+20:17:22 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+20:17:22 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+20:17:41 | INFO    | __main__ | POST /api/check received from browser
+20:17:41 | INFO    | __main__ | GUI request: claim='putin is dead' model=gemma:latest per_source_limit=1
+20:17:41 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+20:17:41 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+20:17:41 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+20:17:41 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+20:17:41 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+20:17:41 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+20:17:41 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+20:17:41 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+20:17:41 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+20:17:41 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+20:17:41 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+20:17:41 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+20:17:42 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+20:17:43 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+20:17:44 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+20:17:44 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+20:17:44 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+20:17:44 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+20:17:44 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+20:17:44 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+20:17:45 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+20:17:45 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+20:17:45 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+20:17:46 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+20:17:46 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+20:17:46 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+20:17:46 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+20:17:47 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+20:17:47 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+20:17:47 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+20:17:47 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+20:17:47 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+20:17:47 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+20:17:47 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+20:17:47 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+20:17:47 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+20:17:47 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+20:17:47 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+20:17:47 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+20:17:47 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+20:17:47 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+20:17:47 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+20:17:48 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+20:17:48 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+20:17:48 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+20:17:48 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 111 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pX0RtQlMyaGU5M1M4VXJIb0pueE1DVV94T3VQMUNkNXFlRC14WVZ3dEVMZTJ4Uk5oS0JERFNQdTdJZFlYRjZKcV9UbmtoUlNmdnZpU2l0NmJfdw?oc=5
+20:17:48 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 29 feed item(s), 116 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+20:17:48 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXhCWko2dFM4QmxQRi1iUlh0WGlmTE4tczQ5bHlTVVltbndSdWlDOWFKV0RSLWl1YnRSQ2hyeEJ3aUN5UG44cTFMU29qdE1WcGpsa2FKVkg3QklJenh2Z3p4UXhJc1hRXzRGVktzTTRkVFBVblFmQ3pvYXZka0V6RmJJXzlyVVpPUWZCTWNYLWxOYXdzc2c?oc=5
+20:17:48 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+20:17:48 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+20:17:48 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+20:17:48 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+20:17:48 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBTNDk2MEZoNWx5TlZIdm8wZUJXRHc1eWtWdDF4eEZvS0p5ODlUWDJ6eXhrVHYtYWg2RkZjN3NOVDVBMWJRbEpfdm5JSUZFVk1FUkRJR2hGd2t5bzl2Z2UzejU5eEh6WE9IYXhxODY0cU1UNTl2U2d1dnVrTnlINHBwX0ZFUXFEbkhSOWdEdzRBYXA3bnM0dWMzSzVOc1M1bHA0S3hZZ3FkUHpicXJ5RUZEakpTVWQ0REdCaVZEd3o0N204TWpmNlVFZlhGQQ?oc=5
+20:17:48 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+20:17:49 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+20:17:49 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+20:17:49 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.14 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUNDRERRRjRkWF9PdXh2ZHU2QmJ3V2I0anpHNXFhVXBYSTVZSWlzV21heUVFNkJPOHQ1eGFGYldULVFrdUJmNkh0YV9KSHpoN3Ruc0Vib3BYUjFLbHVXZGRuRkxQQTFHcHdJTnk2emZBMmJEdW9fSFlNNUNEeEFzYTdESlFheUU4WWwxQ0loTDBRRzl6Zk1Ma0J0R3IzTU5RSkd3WENPVUZxRVI5TGNv?oc=5
+20:17:49 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+20:17:49 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+20:17:49 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+20:17:49 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+20:17:49 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Alexander Litvinenko told Met police Putin ordered his murder, inquiry told - The Guardian
+20:17:50 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+20:17:50 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+20:17:50 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+20:17:50 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+20:17:50 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+20:17:50 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+20:17:50 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+20:17:50 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+20:17:50 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+20:17:50 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+20:17:51 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+20:17:51 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+20:17:51 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+20:17:51 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+20:17:51 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+20:17:51 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+20:17:51 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+20:17:51 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+20:17:52 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+20:17:52 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+20:17:52 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+20:17:52 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+20:17:52 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+20:17:52 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+20:17:52 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+20:17:52 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+20:17:52 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+20:17:52 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+20:17:52 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+20:17:52 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+20:17:53 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+20:17:53 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+20:17:53 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+20:17:53 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+20:17:53 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+20:17:53 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+20:17:53 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+20:17:53 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+20:17:53 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+20:17:53 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+20:17:54 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+20:17:54 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+20:17:54 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+20:17:54 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+20:17:54 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+20:17:54 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+20:17:54 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+20:17:54 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+20:17:54 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+20:17:54 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+20:17:54 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+20:17:55 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+20:17:55 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+20:17:55 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+20:17:55 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+20:17:55 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+20:17:55 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+20:17:55 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+20:17:55 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+20:17:55 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+20:17:55 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+20:17:55 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+20:17:55 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+20:17:56 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+20:17:56 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+20:17:56 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+20:17:56 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+20:17:56 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+20:17:56 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+20:17:56 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+20:17:56 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+20:17:56 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+20:17:56 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivAFBVV95cUxObmF5eTk2VXhtYjlhRmxpanlIR01OTnZWVXhuYnNsdEktVlF1eXkxYUJibnlkbFlRUVRGcm9oVTE2bS15ZEs5SlhpLUhzWVNXbGJVc0NmRW00dWMzNmQwQzNEQzFscUVnV0JjMW04YkxOOUNqQVN2WkotSmpCa09jSHZleWl4aXpWUXhJNWYxXzBWSVlUTGRaaWc0R0VvamxnTl9jRFFQcFZoeF9scU9MUnhVLXhLNjlpcEl6RQ?oc=5
+20:17:57 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+20:17:57 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+20:17:57 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+20:17:57 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+20:17:57 | INFO    | fact_checker.ollama_client | Calling Ollama semantic relevance filter for 9 article(s)
+20:19:59 | ERROR   | __main__ | GUI fact check failed
+Traceback (most recent call last):
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1395, in getresponse
+    response.begin()
+  File "C:\Users\2005s\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 325, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 286, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\2005s\PycharmProjects\coursework\web_server.py", line 70, in do_POST
+    fact_id, fact, articles = pipeline.run(claim)
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\fact_checker\pipeline.py", line 32, in run
+    articles = self.ollama.filter_relevant_articles(claim, articles)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\fact_checker\ollama_client.py", line 75, in filter_relevant_articles
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2005s\PycharmProjects\coursework\.venv\Lib\site-packages\requests\adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+20:19:59 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 500 -
+22:21:36 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+22:21:36 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+22:21:36 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+22:21:40 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+22:21:40 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+22:21:40 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+22:21:41 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+22:21:49 | INFO    | __main__ | POST /api/check received from browser
+22:21:49 | INFO    | __main__ | GUI request: claim='putin is dead' model=llama3.1 per_source_limit=1
+22:21:49 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+22:21:49 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+22:21:49 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+22:21:49 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+22:21:49 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+22:21:49 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+22:21:49 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+22:21:49 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+22:21:49 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+22:21:49 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+22:21:50 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+22:21:50 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+22:21:51 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+22:21:51 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+22:21:51 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+22:21:52 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+22:21:52 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+22:21:52 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+22:21:53 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+22:21:53 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+22:21:53 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+22:21:53 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+22:21:54 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+22:21:54 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+22:21:55 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+22:21:55 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+22:21:55 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+22:21:55 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+22:21:55 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+22:21:55 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+22:21:56 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+22:21:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+22:21:56 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+22:21:56 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+22:21:56 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+22:21:56 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+22:21:56 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 111 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pX0RtQlMyaGU5M1M4VXJIb0pueE1DVV94T3VQMUNkNXFlRC14WVZ3dEVMZTJ4Uk5oS0JERFNQdTdJZFlYRjZKcV9UbmtoUlNmdnZpU2l0NmJfdw?oc=5
+22:21:56 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+22:21:56 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 30 feed item(s), 116 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+22:21:56 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+22:21:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+22:21:56 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+22:21:56 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+22:21:57 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWNXa0NLcXEzaDVuQ2E5bXFrUW5UWFY1azVuOHdNZkVHcVJYUWNuR3NKazhTa2VUWTdnX19iQXNldkgwSnZjaXc4LWFPQlRIOXNoTzBZTURlTm5tU25JamU0YTAyakhRemdOY1JKekRJb3JsYlB5ZHhJdGZpaEN0M3JJdG5heUhUOTIyTWRSM2dKT1JwRTJvdTBFWmI5aHk5NTd1ZkNhcGNDSUFlWnh5cTAybw?oc=5
+22:21:57 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+22:21:57 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+22:21:57 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.14 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUNDRERRRjRkWF9PdXh2ZHU2QmJ3V2I0anpHNXFhVXBYSTVZSWlzV21heUVFNkJPOHQ1eGFGYldULVFrdUJmNkh0YV9KSHpoN3Ruc0Vib3BYUjFLbHVXZGRuRkxQQTFHcHdJTnk2emZBMmJEdW9fSFlNNUNEeEFzYTdESlFheUU4WWwxQ0loTDBRRzl6Zk1Ma0J0R3IzTU5RSkd3WENPVUZxRVI5TGNv?oc=5
+22:21:57 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+22:21:57 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBTNDk2MEZoNWx5TlZIdm8wZUJXRHc1eWtWdDF4eEZvS0p5ODlUWDJ6eXhrVHYtYWg2RkZjN3NOVDVBMWJRbEpfdm5JSUZFVk1FUkRJR2hGd2t5bzl2Z2UzejU5eEh6WE9IYXhxODY0cU1UNTl2U2d1dnVrTnlINHBwX0ZFUXFEbkhSOWdEdzRBYXA3bnM0dWMzSzVOc1M1bHA0S3hZZ3FkUHpicXJ5RUZEakpTVWQ0REdCaVZEd3o0N204TWpmNlVFZlhGQQ?oc=5
+22:21:57 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+22:21:57 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+22:21:57 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:21:57 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+22:21:57 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+22:21:58 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+22:21:58 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+22:21:58 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:21:58 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+22:21:58 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+22:21:58 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+22:21:58 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+22:21:58 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:21:58 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+22:21:58 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+22:21:58 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:21:58 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+22:21:58 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+22:21:58 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+22:21:58 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+22:21:59 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+22:21:59 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+22:21:59 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+22:21:59 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+22:21:59 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+22:21:59 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+22:21:59 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+22:21:59 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+22:22:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+22:22:00 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+22:22:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+22:22:00 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+22:22:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+22:22:00 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+22:22:00 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+22:22:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+22:22:00 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+22:22:01 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+22:22:01 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+22:22:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+22:22:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+22:22:01 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+22:22:01 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+22:22:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+22:22:01 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+22:22:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+22:22:01 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+22:22:01 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+22:22:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+22:22:01 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+22:22:02 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+22:22:02 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+22:22:02 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+22:22:02 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+22:22:02 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+22:22:02 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+22:22:02 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+22:22:02 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+22:22:03 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+22:22:03 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+22:22:03 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+22:22:03 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+22:22:03 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+22:22:03 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+22:22:03 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+22:22:03 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+22:22:03 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+22:22:03 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+22:22:03 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+22:22:03 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+22:22:04 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+22:22:04 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+22:22:04 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:22:04 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+22:22:04 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+22:22:04 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+22:22:04 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+22:22:04 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+22:22:04 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+22:22:04 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+22:22:04 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+22:22:04 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+22:22:04 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+22:22:05 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:22:05 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+22:22:05 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+22:22:05 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivAFBVV95cUxObmF5eTk2VXhtYjlhRmxpanlIR01OTnZWVXhuYnNsdEktVlF1eXkxYUJibnlkbFlRUVRGcm9oVTE2bS15ZEs5SlhpLUhzWVNXbGJVc0NmRW00dWMzNmQwQzNEQzFscUVnV0JjMW04YkxOOUNqQVN2WkotSmpCa09jSHZleWl4aXpWUXhJNWYxXzBWSVlUTGRaaWc0R0VvamxnTl9jRFFQcFZoeF9scU9MUnhVLXhLNjlpcEl6RQ?oc=5
+22:22:06 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+22:22:06 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 9/9 article(s)
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] BBC News: Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NPR: Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] DW: Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:22:06 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NBC News: Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+22:22:10 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))). Using deterministic filter.
+22:22:10 | INFO    | fact_checker.pipeline | Collected 9 source articles. Sending to Ollama.
+22:22:10 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 9 article(s)
+22:22:14 | WARNING | fact_checker.pipeline | Ollama final verification failed/slow (HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))). Using deterministic fallback.
+22:22:14 | INFO    | fact_checker.pipeline | Ollama returned verdict=false confidence=0.75
+22:22:14 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+22:22:14 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=5
+22:22:14 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+22:22:46 | INFO    | __main__ | POST /api/check received from browser
+22:22:46 | INFO    | __main__ | GUI request: claim='putin is dead' model=llama3.1 per_source_limit=5
+22:22:46 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+22:22:46 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+22:22:46 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+22:22:46 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+22:22:46 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+22:22:46 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+22:22:46 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+22:22:46 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+22:22:46 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+22:22:46 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+22:22:46 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+22:22:46 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+22:22:47 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+22:22:47 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+22:22:48 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+22:22:48 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+22:22:48 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+22:22:49 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+22:22:49 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+22:22:49 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+22:22:49 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+22:22:49 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+22:22:49 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+22:22:49 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+22:22:49 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+22:22:49 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+22:22:50 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+22:22:50 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+22:22:50 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+22:22:50 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+22:22:50 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+22:22:50 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+22:22:50 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+22:22:50 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+22:22:50 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+22:22:50 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+22:22:50 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+22:22:51 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+22:22:51 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+22:22:51 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+22:22:51 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+22:22:52 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 111 search item(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pX0RtQlMyaGU5M1M4VXJIb0pueE1DVV94T3VQMUNkNXFlRC14WVZ3dEVMZTJ4Uk5oS0JERFNQdTdJZFlYRjZKcV9UbmtoUlNmdnZpU2l0NmJfdw?oc=5
+22:22:52 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+22:22:52 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+22:22:52 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+22:22:52 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWNXa0NLcXEzaDVuQ2E5bXFrUW5UWFY1azVuOHdNZkVHcVJYUWNuR3NKazhTa2VUWTdnX19iQXNldkgwSnZjaXc4LWFPQlRIOXNoTzBZTURlTm5tU25JamU0YTAyakhRemdOY1JKekRJb3JsYlB5ZHhJdGZpaEN0M3JJdG5heUhUOTIyTWRSM2dKT1JwRTJvdTBFWmI5aHk5NTd1ZkNhcGNDSUFlWnh5cTAybw?oc=5
+22:22:52 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+22:22:52 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+22:22:52 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+22:22:52 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 31 feed item(s), 116 search item(s)
+22:22:52 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+22:22:52 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+22:22:53 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+22:22:53 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+22:22:53 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+22:22:53 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBTNDk2MEZoNWx5TlZIdm8wZUJXRHc1eWtWdDF4eEZvS0p5ODlUWDJ6eXhrVHYtYWg2RkZjN3NOVDVBMWJRbEpfdm5JSUZFVk1FUkRJR2hGd2t5bzl2Z2UzejU5eEh6WE9IYXhxODY0cU1UNTl2U2d1dnVrTnlINHBwX0ZFUXFEbkhSOWdEdzRBYXA3bnM0dWMzSzVOc1M1bHA0S3hZZ3FkUHpicXJ5RUZEakpTVWQ0REdCaVZEd3o0N204TWpmNlVFZlhGQQ?oc=5
+22:22:53 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+22:22:53 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+22:22:53 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+22:22:53 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+22:22:53 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+22:22:53 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:22:53 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+22:22:53 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+22:22:53 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+22:22:53 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+22:22:53 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+22:22:53 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.14 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUNDRERRRjRkWF9PdXh2ZHU2QmJ3V2I0anpHNXFhVXBYSTVZSWlzV21heUVFNkJPOHQ1eGFGYldULVFrdUJmNkh0YV9KSHpoN3Ruc0Vib3BYUjFLbHVXZGRuRkxQQTFHcHdJTnk2emZBMmJEdW9fSFlNNUNEeEFzYTdESlFheUU4WWwxQ0loTDBRRzl6Zk1Ma0J0R3IzTU5RSkd3WENPVUZxRVI5TGNv?oc=5
+22:22:53 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+22:22:53 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:22:53 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXhCWko2dFM4QmxQRi1iUlh0WGlmTE4tczQ5bHlTVVltbndSdWlDOWFKV0RSLWl1YnRSQ2hyeEJ3aUN5UG44cTFMU29qdE1WcGpsa2FKVkg3QklJenh2Z3p4UXhJc1hRXzRGVktzTTRkVFBVblFmQ3pvYXZka0V6RmJJXzlyVVpPUWZCTWNYLWxOYXdzc2c?oc=5
+22:22:54 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+22:22:54 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:22:54 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+22:22:54 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+22:22:54 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+22:22:54 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+22:22:54 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+22:22:55 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+22:22:55 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+22:22:55 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+22:22:55 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+22:22:55 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+22:22:55 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Alexander Litvinenko told Met police Putin ordered his murder, inquiry told - The Guardian
+22:22:55 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivwFBVV95cUxQYi1xRkRPelc1RVlqa09CR0M3SmpiV2Zpa2RTYVUxcGtPemNlYy1Ebm5QeVBzd1MtLThzOXVtNGpwRjRTQlRpcWlIbHFVcGJpbnVITnJNTDhNRnpXNjFuX01RSEFjUU1vd19iNHVLb3NTelZYWDV5eXZGM2dhY0dsT3cyVXRnQUVlT2tTTTZ1bUl0UEllWkFhWmV2SW5STjhmWVhMejl2Z3B1UmVxTm5qaHBCMWxuU0Vic0FoSHRJQQ?oc=5
+22:22:55 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:22:55 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlFNYVJhM2dDQVhvZTZUQ2RwS3BIMThOSjRYQUY1dzlGdnJGTW9tMEhoWmtPY3JhSVFlRGZ0SEN3SzQ3aDNiNXg1ZG9qQjZLVFVMVDBkeHJoTld3RURSbExNaExKZHRzZVp0dXFKbE1BSnR4UHpVOU5HX3pxbzU1UjJ2NlhBMWRSdUliX29aSXFJM0kzU0FoZ3VlblhJN1E?oc=5
+22:22:55 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+22:22:56 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+22:22:56 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+22:22:56 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+22:22:56 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+22:22:56 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+22:22:56 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+22:22:56 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+22:22:56 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+22:22:56 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+22:22:57 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+22:22:57 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Vladimir Putin orders clampdown on 'surrogate' alcohol as deaths rise | Russia - The Guardian
+22:22:57 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+22:22:57 | INFO    | fact_checker.pipeline | The Guardian returned 3 relevant article(s)
+22:22:57 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+22:22:57 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+22:22:57 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+22:22:57 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+22:22:57 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:22:57 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxPNENRc1hMYThVS3o4c1ZYU2NyN1duejkyMGpKN1FDOTIxLWk3c2pSWVFWTjE2c0JUbUhKZUtJSDhRNGVuZDU2eGs4bDJKTWJpUGpxMDFrQ2EwTnhZYWxyTzk0SFV5elpNSWk3UE41U205V1B0MmJoNXdjUFZuMG9JS2drV2ZrRnFTME01TkRDQ3VteTh5SkNOMWpn?oc=5
+22:22:57 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+22:22:57 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+22:22:57 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+22:22:57 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+22:22:57 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+22:22:57 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+22:22:57 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+22:22:57 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+22:22:58 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+22:22:58 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+22:22:58 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+22:22:58 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+22:22:58 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+22:22:58 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+22:22:58 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+22:22:58 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+22:22:58 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+22:22:59 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says Islamic extremists raided concert hall but attack masterminds are yet to be found - AP News
+22:22:59 | INFO    | fact_checker.pipeline | Associated Press returned 3 relevant article(s)
+22:22:59 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+22:22:59 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+22:22:59 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+22:22:59 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+22:22:59 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+22:22:59 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbDhxSjJKM1dvejNmNjY1V20xYVJPLWtqdlJxdlF2TUo0Ni0yN0Nza3kzbWZxdjYweFBpTG1wbE81X0V2MXJrS21QNVpXTWtvRF9WS09aRE5SODNhQTJJOFY0S2Y5OVVmZmZGUlJweW5QQWNfSkY2VmYzekVEMUt3dkVOWldrWFJpU1VIRldCMTBsb2s1Q2ROVklYYV8yeE9rR0N0V2R6b3oyeDBjRUVMczVZS19yYjlUdG55UFo2QVRsSlkwVkJmT1pGVjJGN19WYW9uYQ?oc=5
+22:22:59 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+22:22:59 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+22:22:59 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+22:22:59 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:22:59 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/how-china-became-russia-s-economic-lifeline/a-77193402?maca=en-rss-en-all-1573-xml-mrss
+22:22:59 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+22:23:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+22:23:00 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:23:00 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+22:23:00 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+22:23:00 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Putin suggests Moscow as potential meeting place for talks with Zelensky - France 24
+22:23:00 | INFO    | fact_checker.pipeline | France 24 returned 2 relevant article(s)
+22:23:00 | DEBUG   | fact_checker.sources.rss | DW: article text chars=6002 title=How China became Russia's economic lifeline
+22:23:00 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmt0ZjR6ZVU5NzRXdU94VzZIYUpuYzQtNDlnZUdBMDdYTFQ4RG51aVFpNGZxZE9nUFN5YTk5WlhJWU5Tb0tjOTJ0QjRfcDB2THNmVkoyOTF3d3AzUEgzdXV6SXpic1BBa2F2MXllQ1N4Q2k5a0E2SkRCdWgwNllxQ3pKU2tfd0R3dDJISFJqNFdaZ1J2UFRtZU4xNHhxaTk4RldJUEoyYWdNV3l4SE1BNXJMX3LSAbQBQVVfeXFMT2RfR2hyTnVfN2QxR2p4Sm1IdkNYWVZGbjRQcEpqR2E5MnNlZ2RNTXVfZEZDUTVNREJfREFWcVo5dmRiLTJ4RmZGMFM5ZE9aREg2NmZaTHdyQkJzSEhiWXZJcFZOODNad19XeDljcWNCV0NTamdxQ3RkZ1lPbHRkXzJRd2VhZ1d6WWJNU3Zmb1J6X2hEQU9MS0JZc2RmRFFHY2pPSnNaaFRCdk9feFhTR2hXVllx?oc=5
+22:23:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+22:23:01 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+22:23:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+22:23:01 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+22:23:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+22:23:01 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+22:23:01 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+22:23:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+22:23:01 | DEBUG   | fact_checker.sources.rss | DW: article text chars=832 title=Putin visits memorial to Siberian fire victims - dw.com
+22:23:01 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMingFBVV95cUxObmJNcXIyTTdXemVXblVOcG5Ic2NIcTgyQzFpWXF6UVQydTF1dlhULTJMUjUzbjRiS3dUY3E2eC03SEFvcHdEUjRJQ3JmVy14YVo5ZHlUUEtHYm1DMVRCVDRkMmpSTlc0bm5tUDd1ZGlReld5WHNZNWpnYndhY3Y2RE9jOHkzYjBzckg0RGNqWE9nVDB6MEd2RHZIZ3ZYd9IBngFBVV95cUxNRlVEQllXQmRETWdjcUdDY2JDb19yUnhaejFYZlEyaGhkeV9Ddk04RHVMQzlHNzU2Z1NnUmpTMjJIS0p2T0x2ekYtS2VpVnl2X0pUcmZGNEcxR1lhMVotMW5iUGFLNnVWLUtXeTFyWmxmMzJyb2FnTDhONnJJd1pLN2NZVExEdkpfSzFid3laSnN6b0tsTU1MWjRSRXo2Zw?oc=5
+22:23:02 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+22:23:02 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivAFBVV95cUxObmF5eTk2VXhtYjlhRmxpanlIR01OTnZWVXhuYnNsdEktVlF1eXkxYUJibnlkbFlRUVRGcm9oVTE2bS15ZEs5SlhpLUhzWVNXbGJVc0NmRW00dWMzNmQwQzNEQzFscUVnV0JjMW04YkxOOUNqQVN2WkotSmpCa09jSHZleWl4aXpWUXhJNWYxXzBWSVlUTGRaaWc0R0VvamxnTl9jRFFQcFZoeF9scU9MUnhVLXhLNjlpcEl6RQ?oc=5
+22:23:02 | DEBUG   | fact_checker.sources.rss | DW: article text chars=832 title=Putin says sub nuclear reactor was isolated - dw.com
+22:23:02 | INFO    | fact_checker.pipeline | DW returned 4 relevant article(s)
+22:23:03 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+22:23:03 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMitgFBVV95cUxNejUxRkdQWUEyQk5PYWwzemVLSTdCaXpJNDE2XzBqSXNGNkZHNHk0aVl3S2t3VWlrZ3l5TUwzdVpENzJDSHR1bS1kT3ZmYXROdlZoNlM0N2N4b0JOMVk1R2xkclJ1c1dPSFV0bEczWkVXUHJGRFJMS0xWT0NtTVhpc3NXZEZFZUNiYnNlYTNMMWZzOGZ4VEpNS1R1RWhYZmNkd2hqMDI3b0tGMHo3N3c4RGIxLThrUQ?oc=5
+22:23:03 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin said he prayed for ‘his friend’ Donald Trump after 2024 assassination attempt, U.S. envoy says - NBC News
+22:23:03 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMisAFBVV95cUxPM20zTFdfamJLOUV2UmhBVmZUMTlLZGxEMnMtTWdJYTFid3lTUHdydWRqSDAyTlBHSlhEYWtFTkVUaEtBRkRSNEJBZ2t3UEZFM0NMeTJHYXNIS0p1aEwtQ1VKOThROTh5Z2ZRdWh1RFoxWFpCUnI2cW5LNkFKbU50RWZWXzdGRVUyQXdiRzZsa255emNJR2U4UXg3Rmdkd3Y1ZEdsUWlRRDBhOTY5RWkzUg?oc=5
+22:23:04 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin orders Wagner fighters to sign oath of allegiance to Russia - NBC News
+22:23:04 | INFO    | fact_checker.pipeline | NBC News returned 3 relevant article(s)
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 12/19 article(s)
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] BBC News: Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NPR: Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Alexander Litvinenko told Met police Putin ordered his murder, inquiry told - The Guardian
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Vladimir Putin orders clampdown on 'surrogate' alcohol as deaths rise | Russia - The Guardian
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Putin says Islamic extremists raided concert hall but attack masterminds are yet to be found - AP News
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Putin suggests Moscow as potential meeting place for talks with Zelensky - France 24
+22:23:04 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+22:23:06 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (404 Client Error: Not Found for url: http://localhost:11434/api/generate). Using deterministic filter.
+22:23:06 | INFO    | fact_checker.pipeline | Collected 12 source articles. Sending to Ollama.
+22:23:06 | INFO    | fact_checker.ollama_client | Calling Ollama model=llama3.1 url=http://localhost:11434 with 12 article(s)
+22:23:08 | WARNING | fact_checker.pipeline | Ollama final verification failed/slow (404 Client Error: Not Found for url: http://localhost:11434/api/generate). Using deterministic fallback.
+22:23:08 | INFO    | fact_checker.pipeline | Ollama returned verdict=false confidence=0.75
+22:23:08 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+22:23:08 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=6
+22:23:08 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+22:23:17 | INFO    | __main__ | POST /api/check received from browser
+22:23:17 | INFO    | __main__ | GUI request: claim='putin is dead' model=gemma:latest per_source_limit=5
+22:23:17 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+22:23:17 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+22:23:17 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+22:23:17 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+22:23:17 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+22:23:17 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+22:23:17 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+22:23:17 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+22:23:17 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+22:23:17 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+22:23:17 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+22:23:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+22:23:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+22:23:18 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+22:23:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+22:23:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+22:23:18 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+22:23:19 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+22:23:19 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+22:23:20 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+22:23:20 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+22:23:20 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+22:23:20 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+22:23:20 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+22:23:20 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+22:23:20 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+22:23:21 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+22:23:21 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+22:23:21 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+22:23:21 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+22:23:21 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+22:23:22 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+22:23:22 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+22:23:22 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+22:23:22 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+22:23:22 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+22:23:22 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+22:23:22 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+22:23:22 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+22:23:23 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+22:23:23 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+22:23:23 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+22:23:23 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+22:23:23 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 31 feed item(s), 116 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+22:23:23 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+22:23:23 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXBTNDk2MEZoNWx5TlZIdm8wZUJXRHc1eWtWdDF4eEZvS0p5ODlUWDJ6eXhrVHYtYWg2RkZjN3NOVDVBMWJRbEpfdm5JSUZFVk1FUkRJR2hGd2t5bzl2Z2UzejU5eEh6WE9IYXhxODY0cU1UNTl2U2d1dnVrTnlINHBwX0ZFUXFEbkhSOWdEdzRBYXA3bnM0dWMzSzVOc1M1bHA0S3hZZ3FkUHpicXJ5RUZEakpTVWQ0REdCaVZEd3o0N204TWpmNlVFZlhGQQ?oc=5
+22:23:23 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 111 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pX0RtQlMyaGU5M1M4VXJIb0pueE1DVV94T3VQMUNkNXFlRC14WVZ3dEVMZTJ4Uk5oS0JERFNQdTdJZFlYRjZKcV9UbmtoUlNmdnZpU2l0NmJfdw?oc=5
+22:23:23 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+22:23:23 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWNXa0NLcXEzaDVuQ2E5bXFrUW5UWFY1azVuOHdNZkVHcVJYUWNuR3NKazhTa2VUWTdnX19iQXNldkgwSnZjaXc4LWFPQlRIOXNoTzBZTURlTm5tU25JamU0YTAyakhRemdOY1JKekRJb3JsYlB5ZHhJdGZpaEN0M3JJdG5heUhUOTIyTWRSM2dKT1JwRTJvdTBFWmI5aHk5NTd1ZkNhcGNDSUFlWnh5cTAybw?oc=5
+22:23:23 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+22:23:23 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+22:23:23 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+22:23:23 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+22:23:24 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+22:23:24 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+22:23:24 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.14 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUNDRERRRjRkWF9PdXh2ZHU2QmJ3V2I0anpHNXFhVXBYSTVZSWlzV21heUVFNkJPOHQ1eGFGYldULVFrdUJmNkh0YV9KSHpoN3Ruc0Vib3BYUjFLbHVXZGRuRkxQQTFHcHdJTnk2emZBMmJEdW9fSFlNNUNEeEFzYTdESlFheUU4WWwxQ0loTDBRRzl6Zk1Ma0J0R3IzTU5RSkd3WENPVUZxRVI5TGNv?oc=5
+22:23:24 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+22:23:24 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+22:23:24 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+22:23:24 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+22:23:24 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:23:24 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+22:23:24 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+22:23:24 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:23:24 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+22:23:24 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+22:23:25 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+22:23:25 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+22:23:25 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+22:23:25 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+22:23:25 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:23:25 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXhCWko2dFM4QmxQRi1iUlh0WGlmTE4tczQ5bHlTVVltbndSdWlDOWFKV0RSLWl1YnRSQ2hyeEJ3aUN5UG44cTFMU29qdE1WcGpsa2FKVkg3QklJenh2Z3p4UXhJc1hRXzRGVktzTTRkVFBVblFmQ3pvYXZka0V6RmJJXzlyVVpPUWZCTWNYLWxOYXdzc2c?oc=5
+22:23:25 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+22:23:25 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+22:23:25 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+22:23:25 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+22:23:25 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+22:23:25 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:23:25 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlFNYVJhM2dDQVhvZTZUQ2RwS3BIMThOSjRYQUY1dzlGdnJGTW9tMEhoWmtPY3JhSVFlRGZ0SEN3SzQ3aDNiNXg1ZG9qQjZLVFVMVDBkeHJoTld3RURSbExNaExKZHRzZVp0dXFKbE1BSnR4UHpVOU5HX3pxbzU1UjJ2NlhBMWRSdUliX29aSXFJM0kzU0FoZ3VlblhJN1E?oc=5
+22:23:26 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+22:23:26 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+22:23:26 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+22:23:26 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+22:23:26 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+22:23:26 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+22:23:26 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Alexander Litvinenko told Met police Putin ordered his murder, inquiry told - The Guardian
+22:23:26 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+22:23:26 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivwFBVV95cUxQYi1xRkRPelc1RVlqa09CR0M3SmpiV2Zpa2RTYVUxcGtPemNlYy1Ebm5QeVBzd1MtLThzOXVtNGpwRjRTQlRpcWlIbHFVcGJpbnVITnJNTDhNRnpXNjFuX01RSEFjUU1vd19iNHVLb3NTelZYWDV5eXZGM2dhY0dsT3cyVXRnQUVlT2tTTTZ1bUl0UEllWkFhWmV2SW5STjhmWVhMejl2Z3B1UmVxTm5qaHBCMWxuU0Vic0FoSHRJQQ?oc=5
+22:23:26 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+22:23:26 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+22:23:26 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+22:23:26 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+22:23:27 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+22:23:27 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:23:27 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxPNENRc1hMYThVS3o4c1ZYU2NyN1duejkyMGpKN1FDOTIxLWk3c2pSWVFWTjE2c0JUbUhKZUtJSDhRNGVuZDU2eGs4bDJKTWJpUGpxMDFrQ2EwTnhZYWxyTzk0SFV5elpNSWk3UE41U205V1B0MmJoNXdjUFZuMG9JS2drV2ZrRnFTME01TkRDQ3VteTh5SkNOMWpn?oc=5
+22:23:27 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+22:23:27 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+22:23:27 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+22:23:27 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+22:23:27 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+22:23:27 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+22:23:27 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+22:23:27 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+22:23:27 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+22:23:28 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+22:23:28 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+22:23:28 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+22:23:28 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+22:23:28 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Vladimir Putin orders clampdown on 'surrogate' alcohol as deaths rise | Russia - The Guardian
+22:23:28 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+22:23:28 | INFO    | fact_checker.pipeline | The Guardian returned 3 relevant article(s)
+22:23:28 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+22:23:28 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+22:23:28 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+22:23:28 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+22:23:28 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+22:23:28 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=Putin says Islamic extremists raided concert hall but attack masterminds are yet to be found - AP News
+22:23:28 | INFO    | fact_checker.pipeline | Associated Press returned 3 relevant article(s)
+22:23:28 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+22:23:28 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+22:23:29 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:23:29 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/how-china-became-russia-s-economic-lifeline/a-77193402?maca=en-rss-en-all-1573-xml-mrss
+22:23:29 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+22:23:29 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+22:23:29 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+22:23:29 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+22:23:29 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+22:23:29 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+22:23:29 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+22:23:29 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+22:23:29 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+22:23:29 | DEBUG   | fact_checker.sources.rss | DW: article text chars=6002 title=How China became Russia's economic lifeline
+22:23:29 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmt0ZjR6ZVU5NzRXdU94VzZIYUpuYzQtNDlnZUdBMDdYTFQ4RG51aVFpNGZxZE9nUFN5YTk5WlhJWU5Tb0tjOTJ0QjRfcDB2THNmVkoyOTF3d3AzUEgzdXV6SXpic1BBa2F2MXllQ1N4Q2k5a0E2SkRCdWgwNllxQ3pKU2tfd0R3dDJISFJqNFdaZ1J2UFRtZU4xNHhxaTk4RldJUEoyYWdNV3l4SE1BNXJMX3LSAbQBQVVfeXFMT2RfR2hyTnVfN2QxR2p4Sm1IdkNYWVZGbjRQcEpqR2E5MnNlZ2RNTXVfZEZDUTVNREJfREFWcVo5dmRiLTJ4RmZGMFM5ZE9aREg2NmZaTHdyQkJzSEhiWXZJcFZOODNad19XeDljcWNCV0NTamdxQ3RkZ1lPbHRkXzJRd2VhZ1d6WWJNU3Zmb1J6X2hEQU9MS0JZc2RmRFFHY2pPSnNaaFRCdk9feFhTR2hXVllx?oc=5
+22:23:29 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+22:23:29 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbDhxSjJKM1dvejNmNjY1V20xYVJPLWtqdlJxdlF2TUo0Ni0yN0Nza3kzbWZxdjYweFBpTG1wbE81X0V2MXJrS21QNVpXTWtvRF9WS09aRE5SODNhQTJJOFY0S2Y5OVVmZmZGUlJweW5QQWNfSkY2VmYzekVEMUt3dkVOWldrWFJpU1VIRldCMTBsb2s1Q2ROVklYYV8yeE9rR0N0V2R6b3oyeDBjRUVMczVZS19yYjlUdG55UFo2QVRsSlkwVkJmT1pGVjJGN19WYW9uYQ?oc=5
+22:23:30 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+22:23:30 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+22:23:30 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+22:23:30 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+22:23:30 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+22:23:30 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+22:23:30 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+22:23:30 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+22:23:30 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+22:23:31 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+22:23:31 | DEBUG   | fact_checker.sources.rss | DW: article text chars=832 title=Putin visits memorial to Siberian fire victims - dw.com
+22:23:31 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMingFBVV95cUxObmJNcXIyTTdXemVXblVOcG5Ic2NIcTgyQzFpWXF6UVQydTF1dlhULTJMUjUzbjRiS3dUY3E2eC03SEFvcHdEUjRJQ3JmVy14YVo5ZHlUUEtHYm1DMVRCVDRkMmpSTlc0bm5tUDd1ZGlReld5WHNZNWpnYndhY3Y2RE9jOHkzYjBzckg0RGNqWE9nVDB6MEd2RHZIZ3ZYd9IBngFBVV95cUxNRlVEQllXQmRETWdjcUdDY2JDb19yUnhaejFYZlEyaGhkeV9Ddk04RHVMQzlHNzU2Z1NnUmpTMjJIS0p2T0x2ekYtS2VpVnl2X0pUcmZGNEcxR1lhMVotMW5iUGFLNnVWLUtXeTFyWmxmMzJyb2FnTDhONnJJd1pLN2NZVExEdkpfSzFid3laSnN6b0tsTU1MWjRSRXo2Zw?oc=5
+22:23:31 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Putin suggests Moscow as potential meeting place for talks with Zelensky - France 24
+22:23:31 | INFO    | fact_checker.pipeline | France 24 returned 2 relevant article(s)
+22:23:31 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:23:31 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+22:23:31 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+22:23:31 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+22:23:32 | DEBUG   | fact_checker.sources.rss | DW: article text chars=832 title=Putin says sub nuclear reactor was isolated - dw.com
+22:23:32 | INFO    | fact_checker.pipeline | DW returned 4 relevant article(s)
+22:23:32 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+22:23:32 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+22:23:32 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMivAFBVV95cUxObmF5eTk2VXhtYjlhRmxpanlIR01OTnZWVXhuYnNsdEktVlF1eXkxYUJibnlkbFlRUVRGcm9oVTE2bS15ZEs5SlhpLUhzWVNXbGJVc0NmRW00dWMzNmQwQzNEQzFscUVnV0JjMW04YkxOOUNqQVN2WkotSmpCa09jSHZleWl4aXpWUXhJNWYxXzBWSVlUTGRaaWc0R0VvamxnTl9jRFFQcFZoeF9scU9MUnhVLXhLNjlpcEl6RQ?oc=5
+22:23:33 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he is not 'responsible for loss of life' as Ukraine war drags on - NBC News
+22:23:33 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMitgFBVV95cUxNejUxRkdQWUEyQk5PYWwzemVLSTdCaXpJNDE2XzBqSXNGNkZHNHk0aVl3S2t3VWlrZ3l5TUwzdVpENzJDSHR1bS1kT3ZmYXROdlZoNlM0N2N4b0JOMVk1R2xkclJ1c1dPSFV0bEczWkVXUHJGRFJMS0xWT0NtTVhpc3NXZEZFZUNiYnNlYTNMMWZzOGZ4VEpNS1R1RWhYZmNkd2hqMDI3b0tGMHo3N3c4RGIxLThrUQ?oc=5
+22:23:33 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin said he prayed for ‘his friend’ Donald Trump after 2024 assassination attempt, U.S. envoy says - NBC News
+22:23:33 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMisAFBVV95cUxPM20zTFdfamJLOUV2UmhBVmZUMTlLZGxEMnMtTWdJYTFid3lTUHdydWRqSDAyTlBHSlhEYWtFTkVUaEtBRkRSNEJBZ2t3UEZFM0NMeTJHYXNIS0p1aEwtQ1VKOThROTh5Z2ZRdWh1RFoxWFpCUnI2cW5LNkFKbU50RWZWXzdGRVUyQXdiRzZsa255emNJR2U4UXg3Rmdkd3Y1ZEdsUWlRRDBhOTY5RWkzUg?oc=5
+22:23:34 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin orders Wagner fighters to sign oath of allegiance to Russia - NBC News
+22:23:34 | INFO    | fact_checker.pipeline | NBC News returned 3 relevant article(s)
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 12/19 article(s)
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Putin says gunmen who raided Moscow concert hall tried to escape to Ukraine. Kyiv denies involvement - AP News
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] NPR: Putin Says Deadly Mall Fire In Central Russia Due To 'Criminal Negligence' : The Two-Way - NPR
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] BBC News: Children among victims in Russian strikes, hours after Trump-Putin talks shelved - BBC
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Putin says Russia fired experimental ballistic missile into Ukraine - The Guardian
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Alexander Litvinenko told Met police Putin ordered his murder, inquiry told - The Guardian
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] The Guardian: Vladimir Putin orders clampdown on 'surrogate' alcohol as deaths rise | Russia - The Guardian
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: Putin says Islamic extremists raided concert hall but attack masterminds are yet to be found - AP News
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Putin suggests Moscow as potential meeting place for talks with Zelensky - France 24
+22:23:34 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:24:21 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+22:24:21 | INFO    | fact_checker.pipeline | Collected 12 source articles. Sending to Ollama.
+22:24:21 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 12 article(s)
+22:25:05 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_false",
+  "verified_story": "There is no evidence to support the claim that a summit between Trump and Putin was held.",
+  "confidence": 0.8,
+  "agreed_points": [],
+  "disputed_points": [
+    "Some sources suggest the possibility of a future summit between the two leaders."
+  ],
+  "missing_context": "Further information is needed to determine if any plans for a summit have been finalized or are under discussion."
+}
+22:25:05 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_false confidence=0.80
+22:25:05 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+22:25:05 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=7
+22:25:05 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+22:32:27 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+22:32:27 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+22:32:27 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+22:32:31 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+22:32:31 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+22:32:31 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+22:32:31 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+22:32:50 | INFO    | __main__ | POST /api/check received from browser
+22:32:50 | INFO    | __main__ | GUI request: claim='putin is dead' model=llama3.1 per_source_limit=1
+22:32:50 | INFO    | fact_checker.pipeline | Starting fact check: putin is dead
+22:32:50 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+22:32:50 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+22:32:50 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+22:32:50 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+22:32:50 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+22:32:50 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+22:32:50 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+22:32:50 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+22:32:50 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+22:32:51 | DEBUG   | fact_checker.sources.rss | CNN: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | NPR: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | BBC News: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | Sky News: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search putin is dead
+22:32:51 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search putin is dead
+22:32:52 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search putin is dead
+22:32:52 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin is dead"
+22:32:52 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin is dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin dead"
+22:32:53 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin died"
+22:32:54 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin dead"
+22:32:54 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin died"
+22:32:54 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin died"
+22:32:54 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin died"
+22:32:54 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death"
+22:32:54 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin died"
+22:32:54 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin died"
+22:32:55 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin died"
+22:32:55 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin died"
+22:32:55 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death rumors"
+22:32:55 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death"
+22:32:55 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "putin death hoax"
+22:32:56 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "putin death hoax"
+22:32:56 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | CNN: google news search "putin death hoax"
+22:32:56 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death rumors"
+22:32:56 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "putin death hoax"
+22:32:57 | DEBUG   | fact_checker.sources.rss | Sky News: google news search "is putin alive"
+22:32:57 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "putin death hoax"
+22:32:57 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search "is putin alive"
+22:32:57 | DEBUG   | fact_checker.sources.rss | NPR: google news search "putin death hoax"
+22:32:57 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "putin death hoax"
+22:32:57 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "putin death hoax"
+22:32:57 | DEBUG   | fact_checker.sources.rss | CNN: google news search "is putin alive"
+22:32:57 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search "is putin alive"
+22:32:57 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+22:32:57 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+22:32:57 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | BBC News: google news search "is putin alive"
+22:32:58 | DEBUG   | fact_checker.sources.rss | NPR: google news search "is putin alive"
+22:32:58 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search "is putin alive"
+22:32:58 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 109 search item(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+22:32:58 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search "is putin alive"
+22:32:58 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 125 search item(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+22:32:58 | INFO    | fact_checker.pipeline | The Guardian returned 0 relevant article(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 103 search item(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+22:32:58 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | DW: google news search putin is dead
+22:32:58 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 34 feed item(s), 111 search item(s)
+22:32:58 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+22:32:58 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 101 search item(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlFNYVJhM2dDQVhvZTZUQ2RwS3BIMThOSjRYQUY1dzlGdnJGTW9tMEhoWmtPY3JhSVFlRGZ0SEN3SzQ3aDNiNXg1ZG9qQjZLVFVMVDBkeHJoTld3RURSbExNaExKZHRzZVp0dXFKbE1BSnR4UHpVOU5HX3pxbzU1UjJ2NlhBMWRSdUliX29aSXFJM0kzU0FoZ3VlblhJN1E?oc=5
+22:32:59 | DEBUG   | fact_checker.sources.rss | France 24: google news search putin is dead
+22:32:59 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 101 search item(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+22:32:59 | INFO    | fact_checker.pipeline | NPR returned 0 relevant article(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | Politico: google news search putin is dead
+22:32:59 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 31 feed item(s), 116 search item(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+22:32:59 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+22:32:59 | DEBUG   | fact_checker.sources.rss | Euronews: google news search putin is dead
+22:32:59 | DEBUG   | fact_checker.sources.rss | CBS News: google news search putin is dead
+22:32:59 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin is dead"
+22:32:59 | DEBUG   | fact_checker.sources.rss | NBC News: google news search putin is dead
+22:33:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin is dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin is dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | ABC News: google news search putin is dead
+22:33:00 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:33:00 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+22:33:00 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin is dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin is dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin is dead"
+22:33:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin died"
+22:33:01 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin is dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin dead"
+22:33:01 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin died"
+22:33:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin died"
+22:33:02 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death"
+22:33:02 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin died"
+22:33:02 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin dead"
+22:33:02 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin died"
+22:33:02 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death"
+22:33:02 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin died"
+22:33:02 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death"
+22:33:02 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death rumors"
+22:33:03 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death"
+22:33:03 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin died"
+22:33:03 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death"
+22:33:03 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death rumors"
+22:33:03 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death"
+22:33:03 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death rumors"
+22:33:04 | DEBUG   | fact_checker.sources.rss | DW: google news search "putin death hoax"
+22:33:04 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death rumors"
+22:33:04 | DEBUG   | fact_checker.sources.rss | France 24: google news search "putin death hoax"
+22:33:05 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death rumors"
+22:33:05 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death"
+22:33:05 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death rumors"
+22:33:05 | DEBUG   | fact_checker.sources.rss | DW: google news search "is putin alive"
+22:33:05 | DEBUG   | fact_checker.sources.rss | Politico: google news search "putin death hoax"
+22:33:05 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "putin death hoax"
+22:33:05 | DEBUG   | fact_checker.sources.rss | France 24: google news search "is putin alive"
+22:33:05 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "putin death hoax"
+22:33:06 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death rumors"
+22:33:06 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "putin death hoax"
+22:33:06 | DEBUG   | fact_checker.sources.rss | DW: loaded 141 feed item(s), 111 search item(s)
+22:33:06 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.07 url=https://www.dw.com/en/russian-president-vladimir-putin-in-beijing-for-talks-with-chinese-leader-xi-jinping/live-77220110?maca=en-rss-en-all-1573-xml-mrss
+22:33:06 | DEBUG   | fact_checker.sources.rss | Euronews: google news search "is putin alive"
+22:33:06 | DEBUG   | fact_checker.sources.rss | Politico: google news search "is putin alive"
+22:33:06 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 105 search item(s)
+22:33:06 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFFWNnhGRWM0d3FPY1hTWUNNYnFsTTVlT0hJb1VlNmxrSXVCVGxqTEkzVGtuUzlLaFEtNi1XV3JaWVJGNDVJeWdDd1ZhUEFWZExSeTFUS0RpU0NPanZGYXZpR0VQajBNaHRhalB5am9jcW5pN2hNTHA1aHQweDdvN0RFSnU0RW1RTzFlVGdieml1ZlU?oc=5
+22:33:06 | DEBUG   | fact_checker.sources.rss | CBS News: google news search "is putin alive"
+22:33:06 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "putin death hoax"
+22:33:07 | DEBUG   | fact_checker.sources.rss | NBC News: google news search "is putin alive"
+22:33:07 | DEBUG   | fact_checker.sources.rss | DW: article text chars=7398 title=Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:33:07 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+22:33:07 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 108 search item(s)
+22:33:07 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+22:33:07 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 106 search item(s)
+22:33:07 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXpPRWkyMDF6cDdfRDhmbzZUZUZhZ2FlbGhwQzRlSERvTzBCVjBMN3R3RzQ4WEF1MzBKSzFqZm8xZDJnMWczNHdLbnA5Q0NpODNDWDZHaGluTERyVGwwakpHT19JWTZSbVZJcEZHZmNhUm1XZTFZcnM3YjdHN3JaTFZSRGEtZXJrcU56YV9NRUlfYkdKYXdUU0lJVktncEhzTFhxd09RNHJhRnBZaWdr?oc=5
+22:33:07 | DEBUG   | fact_checker.sources.rss | ABC News: google news search "is putin alive"
+22:33:07 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 104 search item(s)
+22:33:07 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.07 url=https://news.google.com/rss/articles/CBMifkFVX3lxTE56QVNBcnJhc2xzY0JVaDJVb2ZiX21FWmkwSFQ4ZGJqLWdvZ2dwc1EyWFhsb2o1WEFidjVEdndmc25CYi1PeWZBWnVac2syY3RZeTNFTXBsX25MN3ByWTdxQm9qU2dwMWFrWFUzTFF0Y2ZtNHg5eWc5UXFoLTdmUdIBgwFBVV95cUxQVDliT2dxSmRSYlk5SGk2ZVFKbkFqNElscFJYbXZnWWJmbjhmaFpmci12b1hjS1lqa0VYU3ZQVXhDeWhyNHJJYzl4QnhrbmltdTlocmg1WGpFZGp0NEJSaGN0QWZmMERHWGJ6aFEtVEJBWkV0d1Y2ZXRqVzVNQXhrQndmdw?oc=5
+22:33:08 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 103 search item(s)
+22:33:08 | INFO    | fact_checker.pipeline | NBC News returned 0 relevant article(s)
+22:33:08 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title=Falsehoods swirl around Trump-Putin summit - France 24
+22:33:08 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+22:33:08 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 0 search item(s)
+22:33:08 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+22:33:08 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Playbook: What comes next after the Trump-Putin summit - Politico
+22:33:08 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+22:33:09 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:33:09 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 5/5 article(s)
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Associated Press: The differences — and similarities — in the Trump and Putin visits to China - AP News
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] DW: Russian President Vladimir Putin in Beijing for talks with Chinese leader Xi Jinping
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] France 24: Falsehoods swirl around Trump-Putin summit - France 24
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] Politico: Playbook: What comes next after the Trump-Putin summit - Politico
+22:33:09 | INFO    | fact_checker.ollama_client | Deterministic keep [refutes 0.90] CBS News: Zelenskyy says Trump-Putin summit will achieve nothing, vows Ukraine will not give up land - CBS News
+22:33:11 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (404 Client Error: Not Found for url: http://localhost:11434/api/generate). Using deterministic filter.
+22:33:11 | INFO    | fact_checker.pipeline | Using deterministic verdict because articles only refute a death claim.
+22:33:11 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+22:33:11 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=8
+22:33:11 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
