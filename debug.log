@@ -1514,3 +1514,254 @@ requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434
 22:33:11 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
 22:33:11 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=8
 22:33:11 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+13:41:10 | INFO    | fact_checker.logging_config | Debug logging enabled. Console output is mirrored to C:\Users\2005s\PycharmProjects\coursework\debug.log
+13:41:10 | INFO    | __main__ | Fact checker GUI: http://localhost:8000
+13:41:10 | INFO    | __main__ | Paste a claim in the browser. Every pipeline step will print here.
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET / HTTP/1.1" 200 -
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/styles.css HTTP/1.1" 200 -
+13:41:12 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /web/app.js HTTP/1.1" 200 -
+13:41:13 | INFO    | __main__ | HTTP 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+13:41:56 | INFO    | __main__ | POST /api/check received from browser
+13:41:56 | INFO    | __main__ | GUI request: claim='milk is black?' model=gemma:latest per_source_limit=1
+13:41:56 | INFO    | fact_checker.pipeline | Starting fact check: milk is black?
+13:41:56 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+13:41:56 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+13:41:56 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+13:41:56 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+13:41:57 | DEBUG   | fact_checker.sources.rss | CNN: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | NPR: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | BBC News: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search milk is black?
+13:41:57 | DEBUG   | fact_checker.sources.rss | Sky News: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search milk is black?
+13:41:58 | DEBUG   | fact_checker.sources.rss | CNN: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | Sky News: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | BBC News: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | NPR: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search milk black
+13:41:58 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+13:41:59 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 199 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+13:41:59 | INFO    | fact_checker.pipeline | CNN returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search milk black
+13:41:59 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+13:41:59 | INFO    | fact_checker.pipeline | BBC News returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | DW: google news search milk is black?
+13:41:59 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+13:41:59 | INFO    | fact_checker.pipeline | The New York Times returned 0 relevant article(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qOExpc0c5bV81MHJ2Qko2bGxWcmtQZUpRdXlwQUZfT201QWhsVElaaVUzSkk0SHQ4REEyazlpVWNQZmlQbTlKT1d1aVdyTzBBQ29n?oc=5
+13:41:59 | DEBUG   | fact_checker.sources.rss | France 24: google news search milk is black?
+13:41:59 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+13:41:59 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+13:41:59 | INFO    | fact_checker.pipeline | Al Jazeera returned 0 relevant article(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMidEFVX3lxTE9fNGZkMFd1ZmZ6NG5fMGptOUZVNUwwdFBadS12TV95dno0TEhLMkVkRWRrUnVwVDFUQ0VubHNEMTh1N3Q1eFFuZFZ5X01FNFpjUHNXbmJIckRxTGpISmRlQnZ0ZmdZTC12Q0F1R2JhVVlPVzNY?oc=5
+13:42:00 | DEBUG   | fact_checker.sources.rss | Euronews: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+13:42:00 | INFO    | fact_checker.pipeline | Associated Press returned 0 relevant article(s)
+13:42:00 | DEBUG   | fact_checker.sources.rss | Politico: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | CBS News: google news search milk is black?
+13:42:00 | DEBUG   | fact_checker.sources.rss | DW: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | France 24: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | Euronews: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Dustin Lance Black, Inspired By Harvey Milk - NPR
+13:42:01 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+13:42:01 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+13:42:01 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Black Milk, Royal Court, London - The Guardian
+13:42:01 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+13:42:01 | DEBUG   | fact_checker.sources.rss | Politico: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | ABC News: google news search milk is black?
+13:42:01 | DEBUG   | fact_checker.sources.rss | NBC News: google news search milk is black?
+13:42:01 | DEBUG   | fact_checker.sources.rss | CBS News: google news search milk black
+13:42:01 | DEBUG   | fact_checker.sources.rss | DW: loaded 140 feed item(s), 200 search item(s)
+13:42:01 | INFO    | fact_checker.pipeline | DW returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 192 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | France 24 returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | Euronews returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | ABC News: google news search milk black
+13:42:02 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | Politico returned 0 relevant article(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+13:42:02 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMifkFVX3lxTFBVQzRmZkwySEZ0X2Y4MVVub0xoR0hnd0dla0Q2N2NBREpJUjlQZzdMeXByVjVsNGgyZmhLVkNTQ0FRMW90ZGVnSmNYcFRCNDRTbjhjdlFzRHNHMmd4T2pYMVl2X2R6VlJ4TWFIVmg5WE8zcTZSWVNteHdvWlJLQQ?oc=5
+13:42:02 | DEBUG   | fact_checker.sources.rss | NBC News: google news search milk black
+13:42:02 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 6 search item(s)
+13:42:02 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=832 title=Moms Sharing Milk On The Black Market - CBS News
+13:42:03 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+13:42:03 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fcWx4UW1ZVmpjaXByX0Y2V2sxSkx0TUxiVlRJeHBXTVUxU1ZBelpsaGhUaldleXRwSlB1OUxGVDlvUnh0WTR2VHVmeHVlLXR2?oc=5
+13:42:04 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Black kids twice as likely to have food sensitivities to peanuts, eggs, milk - NBC News
+13:42:04 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 4/4 article(s)
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NPR: Dustin Lance Black, Inspired By Harvey Milk - NPR
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] The Guardian: Black Milk, Royal Court, London - The Guardian
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] CBS News: Moms Sharing Milk On The Black Market - CBS News
+13:42:04 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NBC News: Black kids twice as likely to have food sensitivities to peanuts, eggs, milk - NBC News
+13:42:51 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+13:42:51 | INFO    | fact_checker.pipeline | Collected 4 source articles. Sending to Ollama.
+13:42:51 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 4 article(s)
+13:43:28 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "not_enough_evidence",
+  "verified_story": "The provided sources do not contain any information regarding the claim that milk is black.",
+  "confidence": 0.0,
+  "agreed_points": [],
+  "disputed_points": [],
+  "missing_context": "The sources primarily address the use of cookies and privacy settings, rather than the claim about the color of milk."
+}
+13:43:28 | INFO    | fact_checker.pipeline | Ollama returned verdict=not_enough_evidence confidence=0.00
+13:43:28 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+13:43:28 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=9
+13:43:28 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
+13:44:17 | INFO    | __main__ | POST /api/check received from browser
+13:44:17 | INFO    | __main__ | GUI request: claim='the war in Ukraine is ended' model=gemma:latest per_source_limit=1
+13:44:17 | INFO    | fact_checker.pipeline | Starting fact check: the war in Ukraine is ended
+13:44:17 | INFO    | fact_checker.pipeline | Collecting articles from 15 sources
+13:44:17 | DEBUG   | fact_checker.sources.rss | BBC News: loading feed https://feeds.bbci.co.uk/news/rss.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | Sky News: loading feed https://feeds.skynews.com/feeds/rss/world.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | Associated Press: loading feed https://apnews.com/hub/ap-top-news?output=rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | CNN: loading feed http://rss.cnn.com/rss/edition.rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | The New York Times: loading feed https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | The Guardian: loading feed https://www.theguardian.com/world/rss
+13:44:17 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading feed https://www.aljazeera.com/xml/rss/all.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | NPR: loading feed https://feeds.npr.org/1001/rss.xml
+13:44:17 | DEBUG   | fact_checker.sources.rss | CNN: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | BBC News: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | NPR: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Sky News: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search the war in Ukraine is ended
+13:44:18 | DEBUG   | fact_checker.sources.rss | CNN: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Sky News: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | BBC News: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | The New York Times: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | NPR: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Al Jazeera: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | The Guardian: google news search war ukraine ended
+13:44:19 | DEBUG   | fact_checker.sources.rss | Sky News: loaded 10 feed item(s), 0 search item(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | DW: loading feed https://rss.dw.com/xml/rss-en-all
+13:44:19 | INFO    | fact_checker.pipeline | Sky News returned 0 relevant article(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | CNN: loaded 50 feed item(s), 200 search item(s)
+13:44:19 | DEBUG   | fact_checker.sources.rss | CNN: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU0zVjBkRW1xUWQ0MGJyVjZERVZDeWtfdWYwajE5ZVl0TkNQdTlOOXpOYVluY0pKc2NwTFdrZ3V5cjBETUIxNmdnb0RJU1FqYUh2bVBtY1NXS0tUb1F0SjdqQU1SeERaOTVYM3VlV2MyZGdXRTdXMzNsUk93blF5bQ?oc=5
+13:44:19 | DEBUG   | fact_checker.sources.rss | Associated Press: google news search war ukraine ended
+13:44:20 | DEBUG   | fact_checker.sources.rss | DW: google news search the war in Ukraine is ended
+13:44:20 | DEBUG   | fact_checker.sources.rss | BBC News: loaded 35 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | BBC News: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LUk9ZTEN4ZU1lQ25HZEFVdnZhekZrTk0yY050TjhJTjFPT0o5WkFmVTZjY2JKaDlYSFEyUUJpbUxLRU1hZldRZlVsYmE3UEJkaW9ERkM1eXRGUQ?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | The New York Times: loaded 28 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | The New York Times: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0ZRb001QWNXVk9WUVdtSVBCdkxEbTI1UWJUUjhUZmVmNUZuc1dIcndwYWNSVlM1SG9TLWtEd3o5OGdVbGZXbUhydlhlVXNfUllZLW9leWVtS29zRzZMTkRVbFhxNkpuY3NTTmYxNXg1TGFHQmtWaFRqV1FvTHFoYVBGblg2T0xXTFQzMV9vZVFhTmtRLXBNOUZB?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | NPR: loaded 10 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | NPR: loading article text score=1.00 url=https://news.google.com/rss/articles/CBMiugFBVV95cUxQWllOaEpDZEUxX0RHTWJwR25YSFBoSHVNNmpYZE9hZmVOSWwyaXh0VVk4dVN5Ry0tSVY2bVNTUjBpZ1VQMXkxRlR5U0JMSW0yZm14dXg0VnBqMzJub29FQTJQcUZURmVmWHVFeUNBenpRU3FjVEdCbjVPWFNCWXFrRHJDVk9KbGVkdU5XN2FveTFRMlVPZUladDkxMGg1RXljT3hZQVpGSVBaaHdjaUFNZnVpU1ZTNG96NlE?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | The Guardian: loaded 45 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | The Guardian: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmFTclV5d0t6WS1tcEhwaG9UVHdIb08xSUR6bHpxWkNfdzlvZjhJZTJ5Y1NjWEQxRXdjbU50RXhHTkEtM04tWkdkbzdwSkp1dzNfTnpNTFZhZW5PcFNDYU85UGVsTHIyZS1NUFdjWThOaHQ1WEc1aHVSYk1tdHpxNVRkMmRLbEk1Mnk3RG1lT2U3N2t0eVhMdWp0bkVlVGlRVXo5emZCTzAwZms4WnNZYkZRcmo4UkxObWNJ?oc=5
+13:44:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loaded 25 feed item(s), 200 search item(s)
+13:44:20 | DEBUG   | fact_checker.sources.rss | Al Jazeera: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMioAFBVV95cUxOTU1Eb3U2UWpZNmQwdkkxYjR4cHFkMWxWanIxdjQ2ek1aNmVkVmQzV1ZkTVZEbHZmYjR6WHRuT1dfNm90bk1HYTB1XzdfX09PVFZJUE1za1dPRzNrbFZrMUNXdTZjczU3QWRxQThqaG5lUEZIei0xaW5zMDEtQTh2NXMyNXdrUlluNExuNmlMYWRSdnZST3EtSmNscTNxV19G0gGmAUFVX3lxTFBVRmpkek1FcXNMd0Q3aHItenlUaFd5dFFOeHpHZDBVbzFEQ2R4cTMzTVF5T20xSnRnUks0M08zYTBPU2g5SjVmdmoyemUzOXhWUGEzbTBlbWcwX2RPRFpTU25LNlNpaE1hcURQal9aOEVLbDJqMEo1cFM0RktkV3B5ejdfYmk2VEFpODRNV0lwWW9KcDctbnVHeUwya2U5S2tVY0xaOUE?oc=5
+13:44:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loaded 0 feed item(s), 200 search item(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | Associated Press: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnBDOE82RmJOQm9MUWxDRnJteVkwU2FseW0yOE5TM1NteWtMb1EwMzJYOWVISFFsODJZNG1QMzQzYXZ5Vm56WkdNMElhUEowb2hwNVFiYzVLQ3pEMmhxMndyQVpHbWs5UXpjNHJaTUtiODV2VVktbkNjSWRhTVA5Q0lfSEE1Qzl0QUdSaGRodGVXbmMyNVJvRlN3?oc=5
+13:44:21 | DEBUG   | fact_checker.sources.rss | CNN: article text chars=832 title=Robots are redefining the war in Ukraine – and forcing Russia onto the back foot - CNN
+13:44:21 | DEBUG   | fact_checker.sources.rss | France 24: loading feed https://www.france24.com/en/rss
+13:44:21 | INFO    | fact_checker.pipeline | CNN returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | DW: google news search war ukraine ended
+13:44:21 | DEBUG   | fact_checker.sources.rss | BBC News: article text chars=832 title=Can the EU find a Russia whisperer to mediate an end to the war in Ukraine? - BBC
+13:44:21 | DEBUG   | fact_checker.sources.rss | Euronews: loading feed https://www.euronews.com/rss?level=theme&name=news
+13:44:21 | INFO    | fact_checker.pipeline | BBC News returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | The New York Times: article text chars=832 title=How War Reshapes Street Style in Ukraine - The New York Times
+13:44:21 | DEBUG   | fact_checker.sources.rss | Politico: loading feed https://rss.politico.com/politics-news.xml
+13:44:21 | INFO    | fact_checker.pipeline | The New York Times returned 1 relevant article(s)
+13:44:21 | DEBUG   | fact_checker.sources.rss | The Guardian: article text chars=832 title=Ukraine war briefing: Big drone deal awaits Trump signature, says Zelenskyy - The Guardian
+13:44:21 | DEBUG   | fact_checker.sources.rss | CBS News: loading feed https://www.cbsnews.com/latest/rss/main
+13:44:21 | DEBUG   | fact_checker.sources.rss | France 24: google news search the war in Ukraine is ended
+13:44:21 | INFO    | fact_checker.pipeline | The Guardian returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | NPR: article text chars=832 title=Peace talks in Geneva to end Russia's war in Ukraine have ended. What's next? - NPR
+13:44:22 | DEBUG   | fact_checker.sources.rss | ABC News: loading feed https://abcnews.go.com/abcnews/topstories
+13:44:22 | INFO    | fact_checker.pipeline | NPR returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | Al Jazeera: article text chars=832 title=Is the war in Ukraine entering a new phase? - Al Jazeera
+13:44:22 | DEBUG   | fact_checker.sources.rss | NBC News: loading feed https://feeds.nbcnews.com/nbcnews/public/news
+13:44:22 | INFO    | fact_checker.pipeline | Al Jazeera returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | Politico: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | Euronews: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | Associated Press: article text chars=832 title=With a stalemate in Ukraine and discontent at home, Putin seems ready to escalate his war - AP News
+13:44:22 | INFO    | fact_checker.pipeline | Associated Press returned 1 relevant article(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | CBS News: google news search the war in Ukraine is ended
+13:44:22 | DEBUG   | fact_checker.sources.rss | DW: loaded 140 feed item(s), 200 search item(s)
+13:44:22 | DEBUG   | fact_checker.sources.rss | DW: loading article text score=0.67 url=https://www.dw.com/en/putin-offers-debt-relief-to-new-recruits-for-ukraine-war/a-77292937?maca=en-rss-en-all-1573-xml-mrss
+13:44:23 | DEBUG   | fact_checker.sources.rss | NBC News: google news search the war in Ukraine is ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | France 24: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | ABC News: google news search the war in Ukraine is ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | Politico: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | DW: article text chars=2672 title=Putin offers debt relief to new recruits for Ukraine war
+13:44:23 | INFO    | fact_checker.pipeline | DW returned 1 relevant article(s)
+13:44:23 | DEBUG   | fact_checker.sources.rss | Euronews: google news search war ukraine ended
+13:44:23 | DEBUG   | fact_checker.sources.rss | CBS News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | ABC News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | NBC News: google news search war ukraine ended
+13:44:24 | DEBUG   | fact_checker.sources.rss | France 24: loaded 24 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | France 24: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJaelFtVGZNdXFYVmdVcXpEbFMtRU5BRUZpcjdGX1BXZ3dObDBsOWZYQTNsanJHTDN1dHIzSGQwcWFDaFVmbjFscXVGemhrWUJqQWFkWDh4U044eFpLbGJLVWZ1XzhsRnEtZEI2WFo5X3BjZFVaN21MSWhsRnN6ZjBRQmhYaVgxU1pEd0JmM3l4SnNlRndLZzFnYVkzRS1WNjIzZ21YSlVBTTNxd3Z6NnR4LXJ6cTY1cTMyV2pCNWxLZw?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | Politico: loaded 30 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | Politico: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWF4LUZHai1zdzRoRWhiSWNRanlhRF9sQUdwUXFSLWJDeExRYVhJWURRbmgtQnlsZ3l3d1RRU0xETzlaOHBOYkJscmxSbTZ0NnlVcTBKSlc0a3gzUUdHNWp3VWxnYlRfempvWktQQ0JBLUx3Qk9velliU1lnenpPcEV4eUdCWXlHZk1zdXdMTEJFakY1ZE1pemEzbVo4amxpUlYzMjZiYjZURmtP?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | Euronews: loaded 50 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | Euronews: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHlBRUd6ODgySGl6azV0YS13ZHA4djVobWp5anN2YlBFcVdIUVpvYzF6NURBbUdXWnlMNHZFNE11dmtfM2JRSlNDVG1Bdy1FaExfNDM5c3luUjAyYmJNYXE5YXRVNGpFN25PZUdsZGRwR1pwVmFEckNoYm9uTzhReVdob2Voekdhb2o2emtPbnZyWkF4NDh3WmR0cjFhQUdBOXBZenZ0WFdpbnRaZUU3SkdoOTk?oc=5
+13:44:24 | DEBUG   | fact_checker.sources.rss | CBS News: loaded 30 feed item(s), 200 search item(s)
+13:44:24 | DEBUG   | fact_checker.sources.rss | CBS News: loading article text score=0.67 url=https://www.cbsnews.com/news/germany-rearms-war-in-ukraine-threatens-security-us-presses-europe-to-shoulder-defense-60-minutes-transcript/
+13:44:24 | DEBUG   | fact_checker.sources.rss | ABC News: loaded 25 feed item(s), 2 search item(s)
+13:44:24 | INFO    | fact_checker.pipeline | ABC News returned 0 relevant article(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | NBC News: loaded 25 feed item(s), 200 search item(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | NBC News: loading article text score=0.67 url=https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWNGTi01RHFiVVlaTl95THR6ckZCTGlGY19yMXl0bVltWWR0RkFaZzVFbl96dXF6b2xrRlYtdnZxcmw2T29HaUFUbHRaUDV4WTRvTjZxUmtLWWZlU3pwXzROdEt2R2o3ZmdkRnRFUTUtSDhseUdieEdsN25KbHVDRTVFQ1dfcUFvVGVtVXVSR1RpSjl4cEhCTUljYw?oc=5
+13:44:25 | DEBUG   | fact_checker.sources.rss | France 24: article text chars=832 title='Self-destructive' Putin loses home support as Ukraine war rages on - Press Review - France 24
+13:44:25 | INFO    | fact_checker.pipeline | France 24 returned 1 relevant article(s)
+13:44:25 | DEBUG   | fact_checker.sources.rss | Politico: article text chars=832 title=Lindsey Graham has a strategy to end Russia's war in Ukraine - Politico
+13:44:25 | INFO    | fact_checker.pipeline | Politico returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | Euronews: article text chars=832 title=Ukraine reburies remains of divisive nationalist World War II leader - Euronews.com
+13:44:26 | INFO    | fact_checker.pipeline | Euronews returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | CBS News: article text chars=8000 title=Germany rearms as ongoing Ukraine war shakes sense of security in Europe
+13:44:26 | INFO    | fact_checker.pipeline | CBS News returned 1 relevant article(s)
+13:44:26 | DEBUG   | fact_checker.sources.rss | NBC News: article text chars=832 title=Putin says he thinks Russia-Ukraine war is coming to an end - NBC News
+13:44:26 | INFO    | fact_checker.pipeline | NBC News returned 1 relevant article(s)
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic semantic filter kept 12/13 article(s)
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 1.00] NPR: Peace talks in Geneva to end Russia's war in Ukraine have ended. What's next? - NPR
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] CNN: Robots are redefining the war in Ukraine – and forcing Russia onto the back foot - CNN
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] BBC News: Can the EU find a Russia whisperer to mediate an end to the war in Ukraine? - BBC
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] The New York Times: How War Reshapes Street Style in Ukraine - The New York Times
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] The Guardian: Ukraine war briefing: Big drone deal awaits Trump signature, says Zelenskyy - The Guardian
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Al Jazeera: Is the war in Ukraine entering a new phase? - Al Jazeera
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Associated Press: With a stalemate in Ukraine and discontent at home, Putin seems ready to escalate his war - AP News
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] DW: Putin offers debt relief to new recruits for Ukraine war
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] France 24: 'Self-destructive' Putin loses home support as Ukraine war rages on - Press Review - France 24
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Politico: Lindsey Graham has a strategy to end Russia's war in Ukraine - Politico
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] Euronews: Ukraine reburies remains of divisive nationalist World War II leader - Euronews.com
+13:44:26 | INFO    | fact_checker.ollama_client | Deterministic keep [context 0.67] CBS News: Germany rearms as ongoing Ukraine war shakes sense of security in Europe
+13:45:13 | WARNING | fact_checker.ollama_client | Ollama semantic filter unavailable/slow (HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=45)). Using deterministic filter.
+13:45:13 | INFO    | fact_checker.pipeline | Collected 12 source articles. Sending to Ollama.
+13:45:13 | INFO    | fact_checker.ollama_client | Calling Ollama model=gemma:latest url=http://localhost:11434 with 12 article(s)
+13:46:34 | DEBUG   | fact_checker.ollama_client | Raw Ollama response: {
+  "verdict": "mostly_true",
+  "verified_story": "Germany is significantly increasing its military spending and capabilities in response to Russia's invasion of Ukraine, with the country's defense minister warning that Russia could attack the West by the end of the decade.",
+  "confidence": 0.8,
+  "agreed_points": [
+    "Germany is rapidly increasing its defense budget and military spending.",
+    "The German military is working to acquire new drones and other advanced technologies.",
+    "The German government is investing in research and development of innovative technologies such as autonomous insects for reconnaissance missions."
+  ],
+  "disputed_points": [],
+  "missing_context": "Further verification is needed regarding the specific plans and capabilities of Germany's military buildup, as well as the potential impact of these developments on international security dynamics."
+}
+13:46:34 | INFO    | fact_checker.pipeline | Ollama returned verdict=mostly_true confidence=0.80
+13:46:34 | DEBUG   | fact_checker.db | Saving fact into SQLite database: C:\Users\2005s\PycharmProjects\coursework\facts.sqlite3
+13:46:34 | INFO    | fact_checker.pipeline | Saved checked fact to database with id=10
+13:46:34 | INFO    | __main__ | HTTP 127.0.0.1 - "POST /api/check HTTP/1.1" 200 -
